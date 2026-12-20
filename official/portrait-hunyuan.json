@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-hunyuan",
+  "type": "portrait",
+  "title": "Hunyuan · 经典立绘",
+  "titleEn": "Hunyuan · Classic",
+  "description": "星港绘制",
+  "descriptionEn": "Art by StarPort",
+  "target": {
+    "companion": "default_codebuddy",
+    "file": "hunyuan.png",
+    "default": true
+  },
+  "entry": "public/world/companion-portraits/hunyuan.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-hunyuan-0.4.0.zip",
+  "preview": {
+    "bytes": 15678,
+    "sha256": "f10bf6bff7eecc885599cfc39bd2e0fd4fd03808f57b43b5b675670d011c4955",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-hunyuan-0.4.0.webp"
+  },
+  "bytes": 979768,
+  "sha256": "09c3643d68f3f14231e629e64ae7ec809befe988cb8503975c94fc483cc84d87",
+  "manifestSha256": "9daad16a475b0716101c0a09419c116756e352376c6c71cc3fe42c6a65c418a1",
+  "signature": "XVU2nuLxaBExdT4gYGEcpma60AWmYCXPu5tMET6gVul0bW8rroJB1Uto7O8Fqh0UPwlUR2W9e6fVHAJATP5VAg=="
+}

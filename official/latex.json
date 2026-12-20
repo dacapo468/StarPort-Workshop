@@ -1,0 +1,22 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "MIT",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "latex",
+  "title": "LaTeX 编辑器",
+  "titleEn": "LaTeX Editor",
+  "description": "编辑 LaTeX 源码、编译和预览 PDF，并在对话中引用选中的源码。",
+  "descriptionEn": "Edit LaTeX source, build and preview PDFs, and quote selected source in conversations.",
+  "entry": "src/plugins/latex.mjs",
+  "type": "plugin",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.4.0/latex-0.4.0.zip",
+  "bytes": 780066,
+  "sha256": "17c039d30a2b6e78bcc03ff2b02e4c1ec2110d549fc952dbfd887b4a5ced2823",
+  "manifestSha256": "520c81d8360b5f08ed9aafc596cddb62e76322aa71116234a2da76ee81c0eadc",
+  "signature": "boL++m+tBS3rk3NbEIkmM2KO9U5vp3GkNpu8rpliGJiseT46Elh63RFdP6hsUlVC33SkSk4k0gYYWNd8Bvk6BQ=="
+}

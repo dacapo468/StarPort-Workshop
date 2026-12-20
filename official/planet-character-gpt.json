@@ -1,0 +1,30 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-character-gpt",
+  "type": "world",
+  "title": "小星球 · ChatGPT",
+  "titleEn": "Little Planet · ChatGPT",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "character-gpt"
+  },
+  "entry": "public/world/assets/gpt_idle.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-gpt-0.4.0.zip",
+  "preview": {
+    "bytes": 13402,
+    "sha256": "36298939baaac6e645a237078f74a682aa457d35a2231639c3ef740b32d73a83",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-gpt-0.4.0.webp"
+  },
+  "bytes": 4538116,
+  "sha256": "f7c4bc91d52af825aed85e1537442b402d2313cb555ed045d43b4fcc6e6a0f96",
+  "manifestSha256": "1be2f2dfcd5daa1bf05c67e84bc0c8eef12784b7af413caa2af5e6b16d4b0693",
+  "signature": "dFsXV5pl23xVqJFwhIuCRQnNzOrApiUMmx6Zyq8ekwlkxfHc2Fxm3DapzAyP5aR6/u6aoAQKgIoREF7muvo8Dw=="
+}

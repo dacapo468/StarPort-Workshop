@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-glm-apprentice-fox-chibi",
+  "type": "portrait",
+  "title": "GLM · 狐耳折扇 Q版",
+  "titleEn": "GLM · Fox & Fan Chibi",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_glm",
+    "file": "glm-apprentice-fox-chibi.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/glm-apprentice-fox-chibi.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-apprentice-fox-chibi-0.4.0.zip",
+  "preview": {
+    "bytes": 20874,
+    "sha256": "8cae0fbf2a19da7ec1fc2913d60bf93e3ca8d577316c588e53c488e465953611",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-apprentice-fox-chibi-0.4.0.webp"
+  },
+  "bytes": 1927811,
+  "sha256": "0b78e2f758faa701e649148cd041ac59efbf2c0c0ee90b79fd8cf71c8d3530d1",
+  "manifestSha256": "6bc36a76c62031f512901582fc20655c511c647882d26dbad9e35bd964c32718",
+  "signature": "OrlFG/5Zt6VltGXg8VysBQPVWb7dIZWMtWyPuqxpM6LJ6P1E+fraPIEXBjiV1aKKA72L6jGFQrE+qNzos6vHAg=="
+}

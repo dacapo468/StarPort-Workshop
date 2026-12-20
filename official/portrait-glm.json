@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ZipZipPipe",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-glm",
+  "type": "portrait",
+  "title": "GLM · 经典立绘",
+  "titleEn": "GLM · Classic",
+  "description": "原设 · ZipZipPipe",
+  "descriptionEn": "Original design · ZipZipPipe",
+  "target": {
+    "companion": "default_glm",
+    "file": "glm.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/glm.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-0.4.0.zip",
+  "preview": {
+    "bytes": 18188,
+    "sha256": "db10a44bd22e8b40b04c9d0d1898340fd7f37041319366e8af2ac75a2ed743e0",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-0.4.0.webp"
+  },
+  "bytes": 1435343,
+  "sha256": "c9ba12a06e62e57575912078c0ba9d44bee952bd18dd6a0facb838ee40aa64ad",
+  "manifestSha256": "58913762a40cf30168393aa936a25f9194b19ef349f7a0275da900167ac0b052",
+  "signature": "Lr7eIRSOSRdD7PchOdUxokpOlK0OpjXNjJ4k2zhIRqPyFO3suCt86hjZMcpcM/0awpkw0VRWMMl4rjtvof6CCg=="
+}

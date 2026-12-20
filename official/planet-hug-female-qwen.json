@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-female-qwen",
+  "type": "world",
+  "title": "小星球 · 女领航员和Qwen贴贴",
+  "titleEn": "Little Planet · Female Navigator and Qwen Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-female-qwen"
+  },
+  "entry": "public/world/assets/protagonist_female_qwen_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-qwen-0.4.0.zip",
+  "bytes": 3080517,
+  "sha256": "b24504cc81ce8bacef33400399b9752f0a29958bf992a9530288c793dba83ee4",
+  "manifestSha256": "e95cfdbb592359ccb49dcdcc4fac331c5e92253d78b2732d8f26914f1401bdc6",
+  "signature": "Yc3/CC5gDZ7qxWeS4nCtzUNj27RJyK1W4M6HkKGIzFttU8zzXyStcQgwwCFqvw2tapkvFXdnDaJ4RYWu2eP1Ag=="
+}

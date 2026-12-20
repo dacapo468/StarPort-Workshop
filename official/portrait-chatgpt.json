@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ZipZipPipe",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-chatgpt",
+  "type": "portrait",
+  "title": "ChatGPT · 经典立绘",
+  "titleEn": "ChatGPT · Classic",
+  "description": "原设 · ZipZipPipe",
+  "descriptionEn": "Original design · ZipZipPipe",
+  "target": {
+    "companion": "default_chatgpt",
+    "file": "chatgpt.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/chatgpt.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-0.4.0.zip",
+  "preview": {
+    "bytes": 22318,
+    "sha256": "5c020d313573738e3dd29ad4556cdc8b1f8903c6bbf7f4ec9877dbd4b2af2c6d",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-0.4.0.webp"
+  },
+  "bytes": 1698186,
+  "sha256": "a55abb8fc4b596433329dbf7baefc4b6ebc7eb1c0c66ea182e0d2704048a42ad",
+  "manifestSha256": "8717afd6a409c2123d19446d68ab18e850ec5d5532d3b0cf94a340cbe2caf274",
+  "signature": "sv9rY4De9u05HM2MBrRpz5fkWUYnQf1XeoBThhnkvO9e5mPUnB7ds9PpVgzieJ/lYeWX3k9i94R0g+/OlL7UBw=="
+}

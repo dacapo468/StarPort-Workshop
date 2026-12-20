@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-claude-apprentice-girl",
+  "type": "portrait",
+  "title": "Claude · 书香",
+  "titleEn": "Claude · Bookworm",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_claude",
+    "file": "claude-apprentice-girl.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/claude-apprentice-girl.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-claude-apprentice-girl-0.4.0.zip",
+  "preview": {
+    "bytes": 25556,
+    "sha256": "5f08e738e4256d649509da6571236d6927541cf6e74d533d7e065b3ac32c7f9b",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-claude-apprentice-girl-0.4.0.webp"
+  },
+  "bytes": 2045792,
+  "sha256": "681aec5b8b97c2f65b36aa7366993ae7c0cfb9ed59325f48e7110c730bfd5c7b",
+  "manifestSha256": "d8cef1a2860773c67d3a1581dc9f1d5b7a2d2f59b6bf75afb950f1b1a11bdef0",
+  "signature": "9K7CzYBBmAmpSZGYL4tVAr7Vv5BDeGL9y3Z8u4xiWn3Uwvsjz6Zlf1GnNNtc3XD6KUMChi2A3q5ZCfRGdts0Dw=="
+}

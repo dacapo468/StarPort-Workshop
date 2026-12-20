@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-female-claude",
+  "type": "world",
+  "title": "小星球 · 女领航员和Claude贴贴",
+  "titleEn": "Little Planet · Female Navigator and Claude Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-female-claude"
+  },
+  "entry": "public/world/assets/protagonist_female_claude_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-claude-0.4.0.zip",
+  "bytes": 3091872,
+  "sha256": "f1976afb66725126d6121fd3c0e2697414a814b0ad60a3793dcaf92fe1dcdf3e",
+  "manifestSha256": "9e8c83c13be50a8d73874a1b31bdaa5c5784c0b5286f4c3a15af3f59887eb010",
+  "signature": "WR6mN7PuXXbUacfeRMS4gyCx8dCA+K9Wyw1mfs0qqFVmYn8P8zwjkDo3vsqbaAo+UnY10ZC+n8NbwtrBCLw1Dg=="
+}

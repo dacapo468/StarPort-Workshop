@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-grok-apprentice-chibi",
+  "type": "portrait",
+  "title": "Grok · 战斧 Q版",
+  "titleEn": "Grok · Battle Axe Chibi",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_grok",
+    "file": "grok-apprentice-chibi.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/grok-apprentice-chibi.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-grok-apprentice-chibi-0.4.0.zip",
+  "preview": {
+    "bytes": 19788,
+    "sha256": "352a98dbd4af26d73245a2531afa7228c2a18ad7cbacc1fce49c0b751538ffbb",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-grok-apprentice-chibi-0.4.0.webp"
+  },
+  "bytes": 1600687,
+  "sha256": "15a75196456863a77ad0f67c741840ad41def98985865fe856ea69fa0f975928",
+  "manifestSha256": "362b262cba94da18271aeb38c587f29fd2d83d978b5b544e58191e7dce4384a4",
+  "signature": "d+clOW8ZfizhEGde5Bu0rIMeabhQ9IqtfUrIkjRRN7t9yNDZCqNwM9qA3DCb2GXC8BkHDiiwGEkNu/A3TWWfDA=="
+}

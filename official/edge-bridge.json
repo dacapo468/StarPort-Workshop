@@ -1,0 +1,22 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "MIT",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "edge-bridge",
+  "title": "Microsoft Edge 与视频字幕",
+  "titleEn": "Microsoft Edge and Video Captions",
+  "description": "通过 Edge 浏览器扩展附加网页标签页，并在发送 B 站视频链接或 BV 号时读取字幕。",
+  "descriptionEn": "Attach web pages through the Edge extension and read captions from Bilibili links or BV IDs.",
+  "entry": "src/plugins/edge-bridge.mjs",
+  "type": "plugin",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.4.0/edge-bridge-0.4.0.zip",
+  "bytes": 58827,
+  "sha256": "501ef439a85864d2dc237d66dfc76f6d4d8072bd4e72424c1573c8c5a7758862",
+  "manifestSha256": "ba2b0725cedc16775f46abc2c862e19d60920baa52de24dd2add4a86cc3c7ee5",
+  "signature": "B8PCatSBwQZNGi9+jY86vP81mXBRBilwEZFNJxA+SRHePTnIPl/1b1DlmUQ85UxzN3ojLqf7ZwTVHibeMX7XAg=="
+}

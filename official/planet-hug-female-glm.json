@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-female-glm",
+  "type": "world",
+  "title": "小星球 · 女领航员和GLM贴贴",
+  "titleEn": "Little Planet · Female Navigator and GLM Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-female-glm"
+  },
+  "entry": "public/world/assets/protagonist_female_glm_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-glm-0.4.0.zip",
+  "bytes": 3000782,
+  "sha256": "3cf2d4f63f685ed346e0ba659f1bb5b9fbb76bf9fac78c515fa99d7d19797d48",
+  "manifestSha256": "3a26feed20ff2ab7f3e512bf247eb712925727b61fa0ed393db327bc2298049c",
+  "signature": "GsJuiZ+akcv42kpo5wjYIPVVS0NH4r2osRd5G7y9zwWbM589cCTXOc1hTaC8F1QnTRiyxVfag3VfXgMtVK/yCw=="
+}

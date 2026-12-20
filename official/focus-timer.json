@@ -1,0 +1,22 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "MIT",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "focus-timer",
+  "title": "专注钟",
+  "titleEn": "Focus Timer",
+  "description": "工作台与小星球同源联动的陪伴专注计时器，单声源轻铃提醒，任一端按停双端同停。",
+  "descriptionEn": "A shared focus timer for the workbench and Little Planet, with one gentle chime and synchronized controls.",
+  "entry": "src/plugins/focus-timer.mjs",
+  "type": "plugin",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.4.0/focus-timer-0.4.0.zip",
+  "bytes": 19474,
+  "sha256": "5242bfe89e435e28cae28c4503f78d8c4bb570ee921883ab97237a886b121d39",
+  "manifestSha256": "0045e7f55ca338fda43d04fa87b616eb88b772b80db7b78ff06030a801ebfb04",
+  "signature": "ffu2lhjtdUOZmM/7wbEHPnNf9gj7eduBDX0Uaxx3Fi/bKpgH/iQFbLKHFHZP2nI//0GU6jcSQf5S6UQ+hhnRCA=="
+}

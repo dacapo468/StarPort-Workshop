@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "上善无形 / ZipZipPipe",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-deepseek",
+  "type": "portrait",
+  "title": "DeepSeek · 经典立绘",
+  "titleEn": "DeepSeek · Classic",
+  "description": "原设 · 上善无形 / ZipZipPipe",
+  "descriptionEn": "Original design · 上善无形 / ZipZipPipe",
+  "target": {
+    "companion": "default_deepseek",
+    "file": "deepseek.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/deepseek.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-0.4.0.zip",
+  "preview": {
+    "bytes": 18862,
+    "sha256": "a44bc76a5d0fef12527cfa9662bde261ea64e3799dc5abfe07b8e77ca273c10f",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-0.4.0.webp"
+  },
+  "bytes": 1189632,
+  "sha256": "13697739d2f8311126d74d7d47119be8017fa0c0edcc08db89cecefe336b2442",
+  "manifestSha256": "9aa07cf1de6ec9af206496b32f1f8d0b7454f041831b6b43d30987361cf47706",
+  "signature": "L+DEY8JPUD0g/03l8vUfHJu/lrynv2+H28A1x3Ria/SLT4Zs1lbxzII0elAM4WQ2XfBtJIZGHd7VnVs8Naj+BA=="
+}

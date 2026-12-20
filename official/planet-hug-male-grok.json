@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-male-grok",
+  "type": "world",
+  "title": "小星球 · 男领航员和Grok贴贴",
+  "titleEn": "Little Planet · Male Navigator and Grok Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-male-grok"
+  },
+  "entry": "public/world/assets/grok_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-grok-0.4.0.zip",
+  "bytes": 2256476,
+  "sha256": "b4de639b24cf6691af345c04d333b297a6fb9003bf941f57e5df90b30b140e18",
+  "manifestSha256": "64ef64a9593fc24166de341b8608863c07cdc181bf4880cda7f7920c34a25021",
+  "signature": "l9s/1ACSS48GzwI0oFAFOZtfNbanoNE/CjbAWGcWb6zZIffShJOVeuTEfbYDCZU2HVnOtRknGBLdUF0k+cgeCg=="
+}

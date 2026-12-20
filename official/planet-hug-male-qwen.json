@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-male-qwen",
+  "type": "world",
+  "title": "小星球 · 男领航员和Qwen贴贴",
+  "titleEn": "Little Planet · Male Navigator and Qwen Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-male-qwen"
+  },
+  "entry": "public/world/assets/qwen_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-qwen-0.4.0.zip",
+  "bytes": 2434877,
+  "sha256": "678152425c4979697aaa345ab2cb8349a6e3368f715ce50bc6abb8b7897f0206",
+  "manifestSha256": "ea0a07aefbbf14d7d200de82f08aa1cb9ae90333aac279c685e10f780b73e437",
+  "signature": "GqBrLplpsQssq1ot66+76kZzxouLvhsTmMxxMz6N33Dhz8cuoAUZ6vQv/fCMk0LMSvM+9jEnwRTLJaPqO1LtBQ=="
+}

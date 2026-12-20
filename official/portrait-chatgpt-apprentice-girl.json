@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-chatgpt-apprentice-girl",
+  "type": "portrait",
+  "title": "ChatGPT · 星轨",
+  "titleEn": "ChatGPT · Star Trails",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_chatgpt",
+    "file": "chatgpt-apprentice-girl.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/chatgpt-apprentice-girl.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-apprentice-girl-0.4.0.zip",
+  "preview": {
+    "bytes": 25634,
+    "sha256": "418c4f6e437f7cab9fad2685ff93ab8e2b1926ecbd15dff846bc0856978090c6",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-apprentice-girl-0.4.0.webp"
+  },
+  "bytes": 2005266,
+  "sha256": "a316131d383bcb83cd80fd0f293d497dd647db4499c00f36dabd906163563931",
+  "manifestSha256": "7279b4cfb264d18cd2c6a8e6ed1a581f279f5320b25baa3894b0b0f2c200f38a",
+  "signature": "ec+jXC8+yFJDRzeDXiP5+LSAysTldzwngimkjg1f+zAcMbG15jtZppDm51nQvSC3DHzhlbnmsMPEOpbxuN7SBw=="
+}

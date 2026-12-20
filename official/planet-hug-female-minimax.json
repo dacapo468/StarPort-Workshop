@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-female-minimax",
+  "type": "world",
+  "title": "小星球 · 女领航员和MiniMax贴贴",
+  "titleEn": "Little Planet · Female Navigator and MiniMax Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-female-minimax"
+  },
+  "entry": "public/world/assets/protagonist_female_minimax_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-minimax-0.4.0.zip",
+  "bytes": 2749758,
+  "sha256": "173510eee209a648c83e8b250e36285f1480bcd3c4e679d505b399c803d4bb35",
+  "manifestSha256": "46ca65ed41035c69e09c67f31fea4b42679b24d406896599f63fb81978e868fe",
+  "signature": "Dp4aYVArY+fZs+/WYLsz1zQzVxPykof6+al4HDa+D90x1i3vKvzqeAFTJSdaB7N+jbO1qTQV2qaHibQjhR9lAA=="
+}

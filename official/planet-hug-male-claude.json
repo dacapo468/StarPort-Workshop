@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-male-claude",
+  "type": "world",
+  "title": "小星球 · 男领航员和Claude贴贴",
+  "titleEn": "Little Planet · Male Navigator and Claude Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-male-claude"
+  },
+  "entry": "public/world/assets/claude_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-claude-0.4.0.zip",
+  "bytes": 2248040,
+  "sha256": "600360a3ccace9c83db09f7dba81f2df64aedfcbc89d3652d7c7af381c837d3f",
+  "manifestSha256": "c60be272b738a15a6adee0ccfd270e6a46733c27da5c9caac614c955ea803f1d",
+  "signature": "XZKq21Q9fBtlzxQU7Fsfpna+0S/wNq/523bXKcsBwZlHuKHgFqoxqh7en2uOerEe/OE5CmVFdPT1qpbweDH6AA=="
+}

@@ -1,0 +1,30 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-character-minimax",
+  "type": "world",
+  "title": "小星球 · MiniMax",
+  "titleEn": "Little Planet · MiniMax",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "character-minimax"
+  },
+  "entry": "public/world/assets/minimax_idle.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-minimax-0.4.0.zip",
+  "preview": {
+    "bytes": 11484,
+    "sha256": "52f5a3d2a2c95a1f55d68d5bca3ec77f0437af2bbe9b56db589fe7910ffa38ec",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-minimax-0.4.0.webp"
+  },
+  "bytes": 3789459,
+  "sha256": "2972f1108fef7e986185077bd85e3beb9399e808263dc7bd0d5016c0a753bb1c",
+  "manifestSha256": "eca96b8b805e5a7aead8efb3567df9a4a3018850e21a72d0e06546e6f64f511f",
+  "signature": "WD3OMqWc3slY5WHeYAIuHNZCovr0yxcD8C8kZVjpVOBSRm9h/6xZNCxC2ptrmULwUNI34FBvAIhKUkeVWrjQBw=="
+}

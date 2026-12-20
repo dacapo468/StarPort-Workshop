@@ -1,0 +1,30 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-character-qwen",
+  "type": "world",
+  "title": "小星球 · Qwen",
+  "titleEn": "Little Planet · Qwen",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "character-qwen"
+  },
+  "entry": "public/world/assets/qwen_idle.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-qwen-0.4.0.zip",
+  "preview": {
+    "bytes": 11250,
+    "sha256": "a68d0ee1e2369b92eace6e7a4ccf82204039690ab45f6123c8563b1effc3ea19",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-qwen-0.4.0.webp"
+  },
+  "bytes": 4456020,
+  "sha256": "03566895905d8582433d1b09f88295bba0b10185c56c6f1ce8438a4f90aff1e0",
+  "manifestSha256": "06cf1fe45518ed4bff326194e701c83de9b61ca507d2dd109e704394a59641ec",
+  "signature": "zs/7/dsQ8Q5zlZiHMyQgQDk528vOcLwOPa5q4hPf5Mk7vjMJM/byHYYp2bllrfJOgSoRVH5/z6mmMHcb+6qsDA=="
+}

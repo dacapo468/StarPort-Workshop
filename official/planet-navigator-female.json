@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-navigator-female",
+  "type": "world",
+  "title": "小星球 · 女领航员",
+  "titleEn": "Little Planet · Female Navigator",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "navigator-female"
+  },
+  "entry": "public/world/assets/protagonist_female_idle.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-navigator-female-0.4.0.zip",
+  "bytes": 1923777,
+  "sha256": "e930651a6d868afd71aa7479c98cc8392ad772f290a281d7f74e59a0cd68f993",
+  "manifestSha256": "4ae6489fb2f1ea19d67069d539b645411ee19566dfe5435354fa92fa9159212b",
+  "signature": "XWVxdgF0/p9PLF2iByW+6oE5pvc3yOXnV5x9tG/jW4Y3Ln/EQbV85+sYhNzx1fOaF1SjI4fPx1Dw7Saignu7Aw=="
+}

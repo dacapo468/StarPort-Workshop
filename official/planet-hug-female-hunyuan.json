@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-female-hunyuan",
+  "type": "world",
+  "title": "小星球 · 女领航员和Hunyuan贴贴",
+  "titleEn": "Little Planet · Female Navigator and Hunyuan Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-female-hunyuan"
+  },
+  "entry": "public/world/assets/protagonist_female_hunyuan_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-hunyuan-0.4.0.zip",
+  "bytes": 2978072,
+  "sha256": "e3fe4063b48f758af1e11bde627e9b96bf932c8a6c732051e302b1b5e3e5b02b",
+  "manifestSha256": "7f8a535a8313788d3721e9b2074d90721cdf5432f6cf83bcd313538623ba1f03",
+  "signature": "CtnUyoSjUHSvSsvo/Dq34rKzHbGslSADnK6Tl7vvmn6+VSfB4dBlN3ROPS0HdAo9dt006hBK4V+kURp7Z+mFBQ=="
+}

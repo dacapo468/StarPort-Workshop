@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-male-glm",
+  "type": "world",
+  "title": "小星球 · 男领航员和GLM贴贴",
+  "titleEn": "Little Planet · Male Navigator and GLM Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-male-glm"
+  },
+  "entry": "public/world/assets/glm_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-glm-0.4.0.zip",
+  "bytes": 2149864,
+  "sha256": "04c14d6315632d24ad9f8aacc3a4db04a8be5b234745bdf03886734aee750698",
+  "manifestSha256": "1462b999f1df294e7af48d72da91af78742120f19f20d3f8855754f9d77789ee",
+  "signature": "HQNXlQx81TusyRrKWpeu13yxKQjjnrW7NPln1Rdv8tGm+b7lziKcY7iNK1CqIh41AKjHNvXfhzELlzfPHfXwBQ=="
+}

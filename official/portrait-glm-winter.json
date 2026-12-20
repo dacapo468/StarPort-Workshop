@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ZipZipPipe",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-glm-winter",
+  "type": "portrait",
+  "title": "GLM · 黑白扶帽装",
+  "titleEn": "GLM · Monochrome Beret",
+  "description": "原画 · ZipZipPipe",
+  "descriptionEn": "Illustration · ZipZipPipe",
+  "target": {
+    "companion": "default_glm",
+    "file": "glm-winter.png",
+    "default": true
+  },
+  "entry": "public/world/companion-portraits/gallery/glm-winter.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-winter-0.4.0.zip",
+  "preview": {
+    "bytes": 17590,
+    "sha256": "1f1d380d0e89d403abe17ff08bbf36c543619efa171a6d0e2fe1e85221289cc4",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-winter-0.4.0.webp"
+  },
+  "bytes": 2841286,
+  "sha256": "8fba50b73dba93163984df3c4dbc86326f1005ae773672dd8b40ff69fb4c8f0c",
+  "manifestSha256": "6284357dec7ccc3974558ac04bc21829f2d61f35537baf65971c204509204c3d",
+  "signature": "r31Y8PF5t3fPdVLcNTzZc47uDIzQUYjYHPJ2ty8kd08rDR5MVUmeAKSn71rmDDyoMJkoYWNiDTsNsp/t7+XxAg=="
+}

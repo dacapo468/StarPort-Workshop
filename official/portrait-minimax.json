@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ZipZipPipe",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-minimax",
+  "type": "portrait",
+  "title": "MiniMax · 经典立绘",
+  "titleEn": "MiniMax · Classic",
+  "description": "原设 · ZipZipPipe",
+  "descriptionEn": "Original design · ZipZipPipe",
+  "target": {
+    "companion": "default_minimax",
+    "file": "minimax.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/minimax.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-minimax-0.4.0.zip",
+  "preview": {
+    "bytes": 18590,
+    "sha256": "77a6b5b54b0c04e253350314c17ef84cb43e45ca74cc81398074d70b46acaca1",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-minimax-0.4.0.webp"
+  },
+  "bytes": 989565,
+  "sha256": "3115109457209402965155dfb2827ef54a84c5e50086d5a40f65812f323e4082",
+  "manifestSha256": "59b2b2916f28ed5b10d922fb8966f162214bb88a56f6ed056289d1b294014c30",
+  "signature": "4ZebyIDhVolFwzRfKsk3y/WmFJMVKhJtp1wxTBbYGp0Q6vpR4HlCXZqFFeCReVRLrLZqdxfGtyo2LGF8f2tpBw=="
+}

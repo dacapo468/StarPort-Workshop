@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-female-gemini",
+  "type": "world",
+  "title": "小星球 · 女领航员和Gemini贴贴",
+  "titleEn": "Little Planet · Female Navigator and Gemini Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-female-gemini"
+  },
+  "entry": "public/world/assets/protagonist_female_gemini_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-gemini-0.4.0.zip",
+  "bytes": 2899457,
+  "sha256": "c59ea12c8af4a4f502c8ec59029011f0322052875ec296c0ca7839e2d17bc67f",
+  "manifestSha256": "ee2773322dda4f37b8c28507624ccf373be232ba61f4a4a0be593709091173d9",
+  "signature": "sKpgg1dRRCyWzh5LWYvq5DS/H6IU3huaZdpL1O2nTEnlzW3+WwiabBBJyoxy2Hn3fazX/jFBbUK4ijVLhp3wCA=="
+}

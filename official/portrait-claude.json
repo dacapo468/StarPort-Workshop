@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ZipZipPipe",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-claude",
+  "type": "portrait",
+  "title": "Claude · 经典立绘",
+  "titleEn": "Claude · Classic",
+  "description": "原设 · ZipZipPipe",
+  "descriptionEn": "Original design · ZipZipPipe",
+  "target": {
+    "companion": "default_claude",
+    "file": "claude.png",
+    "default": true
+  },
+  "entry": "public/world/companion-portraits/claude.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-claude-0.4.0.zip",
+  "preview": {
+    "bytes": 19496,
+    "sha256": "26a4dfe2736d1d244ce6b044b421c18e9d85505bdc6756784862f911fa78631b",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-claude-0.4.0.webp"
+  },
+  "bytes": 1613309,
+  "sha256": "8c2b225c388f53c4e8199b24ec28b1896b8a6f24fa0f4baf0f11ef51418037eb",
+  "manifestSha256": "3acad2270112b41ebd6df12199fc40eb985f18cd4448fd4b311bfb167d5dd43e",
+  "signature": "HrLiLac2g9dVzpurdDz6Ss5dYObIZa3SUdvoDses1vwpwMjkAulBkqN9nipEY/VRupjqI84OOPZDEkvAmFzfBg=="
+}

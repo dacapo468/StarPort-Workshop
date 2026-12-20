@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-room",
+  "type": "world",
+  "title": "小星球 · 客厅",
+  "titleEn": "Little Planet · Living Room",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "room"
+  },
+  "entry": "public/world/assets/living_room_floor_topdown.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-room-0.4.0.zip",
+  "bytes": 11227507,
+  "sha256": "450bca6b0874c0b0d483b0f8fdfd518f41f5e75aebea8ecb199fc605ce1c8b6d",
+  "manifestSha256": "975e220ec3b12e948539714cd0a0c0d8e22c5e9d9e55b1602e7b10f4e08b98db",
+  "signature": "kvyZMLRKzD1GUvJLAcqw2jM5UhmoMMiSwSFspl2r1SUXOFrAA3XIUucYD8KeuRkdaI32kSx2QajUBrVpU9r8Dg=="
+}

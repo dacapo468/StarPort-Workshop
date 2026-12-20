@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-female-gpt",
+  "type": "world",
+  "title": "小星球 · 女领航员和ChatGPT贴贴",
+  "titleEn": "Little Planet · Female Navigator and ChatGPT Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-female-gpt"
+  },
+  "entry": "public/world/assets/protagonist_female_gpt_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-gpt-0.4.0.zip",
+  "bytes": 2895502,
+  "sha256": "8ae05c4cb35390471e3f52faadcf709de7ea4dc522d3342491c5fff01c3d1bff",
+  "manifestSha256": "b2c425a16b84142fa529cfe76eb84643bb87859bf8ae993220066d3b93fba3f9",
+  "signature": "qenM6lUEsG4zNR1/z9LNupPcWmwOjPcGFADiUmOAZ7fYY/ZbiZ7tjhLR0cJdqtkpXE/VeXpfz4hYxUPgW7lSCA=="
+}

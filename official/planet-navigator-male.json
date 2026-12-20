@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-navigator-male",
+  "type": "world",
+  "title": "小星球 · 男领航员",
+  "titleEn": "Little Planet · Male Navigator",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "navigator-male"
+  },
+  "entry": "public/world/assets/protagonist_idle.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-navigator-male-0.4.0.zip",
+  "bytes": 1915145,
+  "sha256": "ab610a9a6d9166cfb0c5befa43661f73f3c9ac07d1d82021bdff0cc21748eb60",
+  "manifestSha256": "3abf29e761a43de7b64e5391fd83868ea106dca3d751fd57602c6cffe65fe052",
+  "signature": "KLfZgLGtumTEGFHp57dvVM2egxP1u7aUVv3XqI/yKz8GqduXB7mIc2V3NHAQ3LhV9FiX92yq0Gh9KDGYW2jzDA=="
+}

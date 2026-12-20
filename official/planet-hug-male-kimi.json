@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-male-kimi",
+  "type": "world",
+  "title": "小星球 · 男领航员和Kimi贴贴",
+  "titleEn": "Little Planet · Male Navigator and Kimi Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-male-kimi"
+  },
+  "entry": "public/world/assets/kimi_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-kimi-0.4.0.zip",
+  "bytes": 2432157,
+  "sha256": "fcb8ad083c1cf653d2d7ec72f390f66249dded8aff4635a2bca6c7abc60f3f60",
+  "manifestSha256": "5b1534866e99c3568a95bd13889a5a747b138b3972d0ac08fe01a772bcac23cf",
+  "signature": "PdNExtjOAHOwwprkvKwIo8F5FKK03ByE88P0ezl7shaQGlzhIXi1tTBI7oNFN87qzQ2ZdUwQ3KyoKwtaVWcvCw=="
+}

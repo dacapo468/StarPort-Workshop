@@ -1,0 +1,30 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-character-claude",
+  "type": "world",
+  "title": "小星球 · Claude",
+  "titleEn": "Little Planet · Claude",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "character-claude"
+  },
+  "entry": "public/world/assets/claude_idle.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-claude-0.4.0.zip",
+  "preview": {
+    "bytes": 10660,
+    "sha256": "2391857ebfcfea1d649795859ff7dc95088d674ec73e19b77ec8c1cb158ada5d",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-claude-0.4.0.webp"
+  },
+  "bytes": 4158384,
+  "sha256": "54a26a623a43a2025814bd7b627be73dbbeec70bfd4a61ae99880bcf67d8fc16",
+  "manifestSha256": "85c40687bba3bc989f7438cb88a22b72ff660b62169b91daf4e0804904cdaa93",
+  "signature": "I1VD1UQ+sDeXQCbNc/AUYnJkBl5BxyjtotTU7viop+JBrAay3GbxkCcgmmiUBfyBYhY9EIZH1HOTNYoz4j3XCg=="
+}

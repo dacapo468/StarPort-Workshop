@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ZipZipPipe",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-kimi",
+  "type": "portrait",
+  "title": "Kimi · 经典立绘",
+  "titleEn": "Kimi · Classic",
+  "description": "原设 · ZipZipPipe",
+  "descriptionEn": "Original design · ZipZipPipe",
+  "target": {
+    "companion": "default_kimi",
+    "file": "kimi.png",
+    "default": true
+  },
+  "entry": "public/world/companion-portraits/kimi.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-kimi-0.4.0.zip",
+  "preview": {
+    "bytes": 24448,
+    "sha256": "fff1be85518ca7fb9a8b6bf60bf0119fe62b525c5c14235385c026866127f29f",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-kimi-0.4.0.webp"
+  },
+  "bytes": 1765396,
+  "sha256": "8f924d02c26f0c44b12db0dded5e90a2751865bb9baf4e305b84170052666a69",
+  "manifestSha256": "2ec5844ba55e6b37d867023604e99773ddfbe5f9aebee08200c79300821bd530",
+  "signature": "Owduc2BKedeebvKDIrhx8zyYhwOf6njfcBPkulrTFejC7gi9afioCUIRf+prZpswKhHIJlQ2bLTtfw+m20LTBw=="
+}

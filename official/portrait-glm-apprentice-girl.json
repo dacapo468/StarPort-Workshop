@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-glm-apprentice-girl",
+  "type": "portrait",
+  "title": "GLM · 对弈",
+  "titleEn": "GLM · Go Player",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_glm",
+    "file": "glm-apprentice-girl.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/glm-apprentice-girl.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-apprentice-girl-0.4.0.zip",
+  "preview": {
+    "bytes": 20458,
+    "sha256": "c61d4dcb3212f1d2ca9d336898371e06a877d486598e9c6e1ab91f34be95f8a3",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-apprentice-girl-0.4.0.webp"
+  },
+  "bytes": 1825002,
+  "sha256": "87f868744691c10cb0df9ca60fe7165539bb7061e9560563dc2313e7ce9a8cc4",
+  "manifestSha256": "fd8bbb3f812b0b60532c603acadc042225f08a436b8e238536c692fc3b99a2f2",
+  "signature": "z1xmBlY5eLJoc+7NcHoG7987K4U3ESQd0ELcJ8N5QBW8y7Mdhy2O8oj5mWgV1KCMxcBQKT18cV6GSuc5bJKpDA=="
+}

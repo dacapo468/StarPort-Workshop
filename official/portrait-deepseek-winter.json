@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ZipZipPipe",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-deepseek-winter",
+  "type": "portrait",
+  "title": "DeepSeek · 冬装小肥鱼",
+  "titleEn": "DeepSeek · Winter Whale",
+  "description": "原画 · ZipZipPipe",
+  "descriptionEn": "Illustration · ZipZipPipe",
+  "target": {
+    "companion": "default_deepseek",
+    "file": "deepseek-winter.png",
+    "default": true
+  },
+  "entry": "public/world/companion-portraits/gallery/deepseek-winter.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-winter-0.4.0.zip",
+  "preview": {
+    "bytes": 18716,
+    "sha256": "05026ef10d379a1b4ea46e190ff94ea4b6ddf4605e7c12875df4388cf9cfbb8b",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-winter-0.4.0.webp"
+  },
+  "bytes": 1563808,
+  "sha256": "49dfba6a74c6983598a365e2060d5d4323abd7d6daa443716e59463e54eb9676",
+  "manifestSha256": "b2ae13eb4808d8840c5df4c5f582d2906173ec5b5f1e697064a88882b29e53d6",
+  "signature": "MIDpbCQTaEG/fMyonsiyUp9hN/zw6HbdDSnIqleTEbSwVM8CNQTFJNtahzcZRoGfEQNUqW4EEPeJzASgm0uuAg=="
+}

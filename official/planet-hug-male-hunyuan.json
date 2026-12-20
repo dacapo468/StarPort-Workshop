@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-male-hunyuan",
+  "type": "world",
+  "title": "小星球 · 男领航员和Hunyuan贴贴",
+  "titleEn": "Little Planet · Male Navigator and Hunyuan Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-male-hunyuan"
+  },
+  "entry": "public/world/assets/hunyuan_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-hunyuan-0.4.0.zip",
+  "bytes": 2183017,
+  "sha256": "343cba0ce623236aa91bf55788153e4e7d52c64dbb6d4256d607ad810517dff7",
+  "manifestSha256": "6b8ee744e810bdfc02bc333114e3b608144625957a41bdaa80290f35ed34add6",
+  "signature": "0M3am5w9kmVNRW/eIL/TS3IgFWCnlol+H/dEtlkM2ACYDs2vtNXiZxK05Kad5xSE71rKKZiwkVRV4RyY2lLpDA=="
+}

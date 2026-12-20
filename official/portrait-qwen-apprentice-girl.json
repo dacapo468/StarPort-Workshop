@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-qwen-apprentice-girl",
+  "type": "portrait",
+  "title": "Qwen · 折扇",
+  "titleEn": "Qwen · Folding Fan",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_qwen",
+    "file": "qwen-apprentice-girl.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/qwen-apprentice-girl.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-qwen-apprentice-girl-0.4.0.zip",
+  "preview": {
+    "bytes": 22738,
+    "sha256": "634d293a6d428bf25bb96c29eba0d54ca2f008d4259136a88020153c3c5c6571",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-qwen-apprentice-girl-0.4.0.webp"
+  },
+  "bytes": 2019894,
+  "sha256": "96550262e4819b7a1d58f6424e79e63a3277ee548560b62a3b7c2f9a83106f6b",
+  "manifestSha256": "eac6c82b07b7c23e24c4f31363ec8e3338c793e9183f14b5eec7a6788280dd29",
+  "signature": "Ts68K40BlczTE6YeFZx3albVUssZzX3MNO/Iz/OH+14fBgA67MqOJezRuIczr5NrESJ50mqbPD+8qs3F2PnLCQ=="
+}

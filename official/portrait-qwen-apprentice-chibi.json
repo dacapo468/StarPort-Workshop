@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-qwen-apprentice-chibi",
+  "type": "portrait",
+  "title": "Qwen · 折扇 Q版",
+  "titleEn": "Qwen · Folding Fan Chibi",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_qwen",
+    "file": "qwen-apprentice-chibi.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/qwen-apprentice-chibi.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-qwen-apprentice-chibi-0.4.0.zip",
+  "preview": {
+    "bytes": 22052,
+    "sha256": "2f5056e8c9e4a27be27d751278406dbe18c0159253268d0c7591d905378709fe",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-qwen-apprentice-chibi-0.4.0.webp"
+  },
+  "bytes": 2009543,
+  "sha256": "45c39dbeda2913cebceec59fc9c3cf0daa19f4cff5cb638d2a95f2b93fd605d0",
+  "manifestSha256": "7ad95ba1080bb5513bebffbb78adf69b104db53ebb90a4b5ebce3380782f6f83",
+  "signature": "Zbn81lyniomboGtosKIZEkhqLm7YK40lRI8n9jQv/+sTJZgolzh8umxivtsmfLeXiIkeGVxaR0ZLGU6diV/RAA=="
+}

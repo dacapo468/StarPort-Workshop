@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-female-xiaofeiyu",
+  "type": "world",
+  "title": "小星球 · 女领航员和DeepSeek贴贴",
+  "titleEn": "Little Planet · Female Navigator and DeepSeek Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-female-xiaofeiyu"
+  },
+  "entry": "public/world/assets/protagonist_female_xiaofeiyu_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-xiaofeiyu-0.4.0.zip",
+  "bytes": 2848102,
+  "sha256": "88636cf76fdb7becf100ed3653b9f07c0bcfac611a84b87f1ce65b7837cb110c",
+  "manifestSha256": "beeb56cc4f12a58064ddc27e6677fc2a27b753dc6ba0114e6a2d10c6f7762d88",
+  "signature": "0voTikmq3CfvqtwuC3yTH7rAZEDN2LVFtgRnxLE+RVwATkfErWav7uHNR46iBffoWuO/jZfL43actXMNQX+2CA=="
+}

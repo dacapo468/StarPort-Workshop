@@ -1,0 +1,22 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "MIT",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "citation-check",
+  "title": "引用核查",
+  "titleEn": "Citation Check",
+  "description": "核查文稿或论文中的文献引用与论断一致性，在对话顶栏和 LaTeX 编辑器中提供入口。",
+  "descriptionEn": "Check whether citations support the claims in a draft or paper. Open from the chat toolbar or LaTeX editor.",
+  "entry": "src/plugins/citation-check.mjs",
+  "type": "plugin",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.4.0/citation-check-0.4.0.zip",
+  "bytes": 610744,
+  "sha256": "699872324a20b9f3cbecb014a15e792f7640adf352ff7de49b85fa7096082a71",
+  "manifestSha256": "4fd3f587a78e42129c7aa6acf8f413c064d82d97cfda0eb9f34b55292ea911ed",
+  "signature": "h+pFHJov+SAFeBwdtaiUAsGsj8LnxJpi1DsH1X/mpitQlQ90FAmYWCKUYXmD53k12hYsuFkE4F9mkruk7jjdCQ=="
+}

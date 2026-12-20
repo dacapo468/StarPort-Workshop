@@ -1,0 +1,30 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-character-glm",
+  "type": "world",
+  "title": "小星球 · GLM",
+  "titleEn": "Little Planet · GLM",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "character-glm"
+  },
+  "entry": "public/world/assets/glm_idle.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-glm-0.4.0.zip",
+  "preview": {
+    "bytes": 9510,
+    "sha256": "1a9739d34039b13a3fdb3571bd0fa884b5ab8fd933dfbfc687826122ca7597d7",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-glm-0.4.0.webp"
+  },
+  "bytes": 3689935,
+  "sha256": "c04aa213fa41986a10bbd47b4d8476f4a8670b26ac7b52b792bc71012f58dfb1",
+  "manifestSha256": "0f0f2c8a64086a5f595b68cbaf02256335a7c3bf9fbf7faf80303ad38113a477",
+  "signature": "ulOrMgCmBU/LbKQSevEnpjle06r1eqHptQNkhpxBaEdRVLZTJAYc2+Z0mGrrzXrSEvDIJsgZgyL4waYBUSFGAQ=="
+}

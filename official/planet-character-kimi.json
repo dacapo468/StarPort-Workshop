@@ -1,0 +1,30 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-character-kimi",
+  "type": "world",
+  "title": "小星球 · Kimi",
+  "titleEn": "Little Planet · Kimi",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "character-kimi"
+  },
+  "entry": "public/world/assets/kimi_idle.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-kimi-0.4.0.zip",
+  "preview": {
+    "bytes": 11072,
+    "sha256": "90610138b6371d00205cbefebb676607788f777f27e1f173f8e091b4cae66538",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-kimi-0.4.0.webp"
+  },
+  "bytes": 4727986,
+  "sha256": "3cfd706ff5c670338a05679b046035be7ef15fd24d2871811e9fad7531bd1a6a",
+  "manifestSha256": "730bd0c2c30c5c34c8ca62683368a84d0f8b7344705edec1118deee224aa0d96",
+  "signature": "3v/6DCaUejSzB4cA5Fek+xp3AtWyrcxQ0kGeJJTN1/8GgunwATJfyzr1M6lHGouH+byiMqBZSmArwXnER94wBQ=="
+}

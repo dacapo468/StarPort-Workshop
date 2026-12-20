@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-kimi-apprentice-girl",
+  "type": "portrait",
+  "title": "Kimi · 月光曲",
+  "titleEn": "Kimi · Moonlight",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_kimi",
+    "file": "kimi-apprentice-girl.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/kimi-apprentice-girl.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-kimi-apprentice-girl-0.4.0.zip",
+  "preview": {
+    "bytes": 22850,
+    "sha256": "e996483c93fb3e7212aeb4bc279400f5cba81cf4276154d00d52d6aefe9e50d3",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-kimi-apprentice-girl-0.4.0.webp"
+  },
+  "bytes": 1982844,
+  "sha256": "74055bddd62825c2a9071fc37e416ac74faafe21bee2435a4a07ed13f94bc8ea",
+  "manifestSha256": "b7920e641bb73cc0186d018e63bdd1f73fb40a3e0ba48058af26b356d96b9028",
+  "signature": "r7jcUdP6bqO2BynWGs0Rh5jS3B4L+ilBHN42Vha2Pdfsgyggr95s6ccMe+Fji7E1/Ffg0JpKUXecNkIRPTBvDw=="
+}

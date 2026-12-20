@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-male-gemini",
+  "type": "world",
+  "title": "小星球 · 男领航员和Gemini贴贴",
+  "titleEn": "Little Planet · Male Navigator and Gemini Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-male-gemini"
+  },
+  "entry": "public/world/assets/gemini_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-gemini-0.4.0.zip",
+  "bytes": 2009270,
+  "sha256": "7d748f45bf45af90cfb75026664ea80fcc88b67c45f0d8f83c46658d93d67ed3",
+  "manifestSha256": "081332b6f84a08c78de5aa6ea6e1211358fd09bc3bf42b014fe41955c1e3ba72",
+  "signature": "HbdPeNc6IvkW8ewPm7RtIpImkNNbDZ5A8XeUwKbNHOY0OrvOmFdG7GxZBt20bRpIUAdGdeN+PlQlc18hmvtIBg=="
+}

@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ZipZipPipe",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-gemini-winter",
+  "type": "portrait",
+  "title": "Gemini · 紫发工程师",
+  "titleEn": "Gemini · Violet Engineer",
+  "description": "原画 · ZipZipPipe",
+  "descriptionEn": "Illustration · ZipZipPipe",
+  "target": {
+    "companion": "default_gemini",
+    "file": "gemini-winter.png",
+    "default": true
+  },
+  "entry": "public/world/companion-portraits/gallery/gemini-winter.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-gemini-winter-0.4.0.zip",
+  "preview": {
+    "bytes": 29298,
+    "sha256": "3be3e894bee93a1cc3e9aa7ccebb4e3929ec4ee2ae806c2cc81a133ff7cb116b",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-gemini-winter-0.4.0.webp"
+  },
+  "bytes": 4024840,
+  "sha256": "bade0007ebc2a85ed8ce92aecb4286e53563531fd9e1f5b19428c65a3f155d63",
+  "manifestSha256": "e6f0ddc25fa1bb8fb7b68e3a475f72629d6b42c57b6fcae74bc4f09ae69ae885",
+  "signature": "+Ed6C5L5hANs4pZIO8qAr8OsmBU04rMq4qCVz8Jw/IDSKNprwuCmYWCL+xm3Hb+6k9ryYMEThvmcsmHayngNAQ=="
+}

@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ZipZipPipe",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-chatgpt-winter",
+  "type": "portrait",
+  "title": "ChatGPT · 白龙托云",
+  "titleEn": "ChatGPT · White Dragon",
+  "description": "原画 · ZipZipPipe",
+  "descriptionEn": "Illustration · ZipZipPipe",
+  "target": {
+    "companion": "default_chatgpt",
+    "file": "chatgpt-winter.png",
+    "default": true
+  },
+  "entry": "public/world/companion-portraits/gallery/chatgpt-winter.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-winter-0.4.0.zip",
+  "preview": {
+    "bytes": 22404,
+    "sha256": "1c4a6e8286a7a2d849996e113eaf9b845f4aad41d54308ef2262bb336cfb11a2",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-winter-0.4.0.webp"
+  },
+  "bytes": 3125597,
+  "sha256": "d264cd18b3be7c4028f934ad19f4968624db9c53cce10cb69a00d73f454a28d3",
+  "manifestSha256": "12a4460b9ae96ce87537c9c92e40286a8f89a944174d981fd20db680ece9fc3b",
+  "signature": "R8uhJ24ToMTEzowlPvEJAlYO8NyfdIFhi7aqGEMRYZq4/2VNV3I6ZcbBNw6L1YP1jJPtDqAzSZRhESUtXuqMDw=="
+}

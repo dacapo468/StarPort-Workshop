@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-kimi-apprentice-chibi",
+  "type": "portrait",
+  "title": "Kimi · 月光曲 Q版",
+  "titleEn": "Kimi · Moonlight Chibi",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_kimi",
+    "file": "kimi-apprentice-chibi.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/kimi-apprentice-chibi.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-kimi-apprentice-chibi-0.4.0.zip",
+  "preview": {
+    "bytes": 21928,
+    "sha256": "e23495afe7e3630c39fa4dd331a85d42cf67889a8b3c96a922088ddc5d2035ed",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-kimi-apprentice-chibi-0.4.0.webp"
+  },
+  "bytes": 2029412,
+  "sha256": "b49f79350bcc565e9d066145a7eefc77e859e3d8e17e451b0ca02248f8100c63",
+  "manifestSha256": "191b17ebd2de133c70da668f12d50d0371d44d0f5f7ffcfeec43269070c6d0de",
+  "signature": "FR34QsWar9bnIbIHmZjoDMt57Ltdn+MXfbklT2n/UMioS5dSTtqOyzJV/6on5wCChD5xkvs4P2shbcPtUtA+DQ=="
+}

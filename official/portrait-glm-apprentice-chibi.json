@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-glm-apprentice-chibi",
+  "type": "portrait",
+  "title": "GLM · 对弈 Q版",
+  "titleEn": "GLM · Go Player Chibi",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_glm",
+    "file": "glm-apprentice-chibi.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/glm-apprentice-chibi.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-apprentice-chibi-0.4.0.zip",
+  "preview": {
+    "bytes": 20666,
+    "sha256": "05284e6337ca00e4cac99acd03a70500ba9292d24088e2926499f07b87e6519b",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-apprentice-chibi-0.4.0.webp"
+  },
+  "bytes": 1869675,
+  "sha256": "00d825afad1b95051253056e3dff8956fa2d5e99c57810f6b28dca7ff6557d89",
+  "manifestSha256": "5f1083f15c547afd484f669faa98817ddcb57016777542fce630fd0cb21d9d80",
+  "signature": "MFuSj0ivux29xRJaf6qLlBFKhMosYbl8GOoFB25+GPWUwxLAB+01ZG0vkP56EH3XmdX9dHJOtT3fPiA0EQfSCg=="
+}

@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-minimax-apprentice-chibi",
+  "type": "portrait",
+  "title": "MiniMax · 海螺映像 Q版",
+  "titleEn": "MiniMax · Seashell Chibi",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_minimax",
+    "file": "minimax-apprentice-chibi.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/minimax-apprentice-chibi.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-minimax-apprentice-chibi-0.4.0.zip",
+  "preview": {
+    "bytes": 17402,
+    "sha256": "ec008201330c51b812eb720cda30408c45e41421a05a5dbd88f5958afe135759",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-minimax-apprentice-chibi-0.4.0.webp"
+  },
+  "bytes": 1342384,
+  "sha256": "158d60847bec76e45568f9c539731ba6c28b5653983e49fc5641a2089fb0129d",
+  "manifestSha256": "bf0662b76c320b8562b0f9933fc0a985ba3790676d1bacd2ee5591f5bfe95b45",
+  "signature": "P7TCJ2Lbr7Ny+k5BIIZ570cAO6qnu8ycJ4znCScR9mirQsRNHAEmhMAMyIsTiG6uE2ycaTBhl0U6Qx3uQaXdBw=="
+}

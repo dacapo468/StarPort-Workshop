@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-gemini-apprentice-chibi",
+  "type": "portrait",
+  "title": "Gemini · 星光 Q版",
+  "titleEn": "Gemini · Starlight Chibi",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_gemini",
+    "file": "gemini-apprentice-chibi.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/gemini-apprentice-chibi.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-gemini-apprentice-chibi-0.4.0.zip",
+  "preview": {
+    "bytes": 21854,
+    "sha256": "c02bee62f0cd116a5ef91c8c335c26bd4176fc6904be1204be1889333ea219a1",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-gemini-apprentice-chibi-0.4.0.webp"
+  },
+  "bytes": 1795905,
+  "sha256": "5367de8e4b137b89be1ed307af1da0b604625fa3f4e658229b9844da4f865c73",
+  "manifestSha256": "ac7e63958f16cc749cab42bef9eca746cf527662b2f5c7d3cefbb2d468c613cb",
+  "signature": "TcME5QoLv0AhMBJ7kJ+Y+S7HOH5hbae93UrZK5/Sshj9bTSmQOq+KXtyP4RPEfhOIXmat4AktAk7w4Ei8rizBw=="
+}

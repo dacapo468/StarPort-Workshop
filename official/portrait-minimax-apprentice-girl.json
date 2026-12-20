@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "ApprenTice",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "portrait-minimax-apprentice-girl",
+  "type": "portrait",
+  "title": "MiniMax · 海螺映像",
+  "titleEn": "MiniMax · Seashell",
+  "description": "原画 · ApprenTice",
+  "descriptionEn": "Illustration · ApprenTice",
+  "target": {
+    "companion": "default_minimax",
+    "file": "minimax-apprentice-girl.png",
+    "default": false
+  },
+  "entry": "public/world/companion-portraits/gallery/minimax-apprentice-girl.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-minimax-apprentice-girl-0.4.0.zip",
+  "preview": {
+    "bytes": 18670,
+    "sha256": "1136fe26747edfec22bdc9ec2c4585f84ca0d076394114ed19526d077e922572",
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-minimax-apprentice-girl-0.4.0.webp"
+  },
+  "bytes": 1326073,
+  "sha256": "7ae810fa51e244a8cfad2e94da0bbf68405c7a3144ebbb95ee7d9ed81145826f",
+  "manifestSha256": "a44235445f51626bac65499c48c5dd112caf26b8eebeb2fecb697ddd67c99220",
+  "signature": "hFFJLKGbjNlofryaJWiLISbGP2JD64oWxxYqyr6JL+jI7pclcOuSUt9L3aMoq54i67dNuCJlXF/62EqutwL/CQ=="
+}

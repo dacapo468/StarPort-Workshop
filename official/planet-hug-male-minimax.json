@@ -1,0 +1,25 @@
+{
+  "version": "0.4.0",
+  "engine": ">=0.4.0 <0.5.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "See CHARACTER-ART-LICENSE.md and included notices",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "planet-hug-male-minimax",
+  "type": "world",
+  "title": "小星球 · 男领航员和MiniMax贴贴",
+  "titleEn": "Little Planet · Male Navigator and MiniMax Hug",
+  "description": "小星球按需美术",
+  "descriptionEn": "On-demand Little Planet artwork",
+  "target": {
+    "group": "hug-male-minimax"
+  },
+  "entry": "public/world/assets/minimax_tietie_c1.png",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-minimax-0.4.0.zip",
+  "bytes": 2152197,
+  "sha256": "cd987a29ca35bc4c8899543ed6e875084c4cb81aeed0ec0491afa685c7bff228",
+  "manifestSha256": "f877a8b684bfd7c5c7ab76e634b6a4599a0a5abdff08ed68cb706cfbd3a63106",
+  "signature": "ch0XvhRZhB2E/eEx8uidYx1NZ8EO70UGcxalmpL1UnryRNiIPy/pagfKSOrmf3EEHKJNuljH287NA7WxUs9kDg=="
+}
