@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -14,9 +14,9 @@
   "entry": "src/plugins/edge-bridge.mjs",
   "type": "plugin",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.4.0/edge-bridge-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.5.0/edge-bridge-0.5.0.zip",
   "bytes": 58827,
-  "sha256": "501ef439a85864d2dc237d66dfc76f6d4d8072bd4e72424c1573c8c5a7758862",
-  "manifestSha256": "ba2b0725cedc16775f46abc2c862e19d60920baa52de24dd2add4a86cc3c7ee5",
-  "signature": "B8PCatSBwQZNGi9+jY86vP81mXBRBilwEZFNJxA+SRHePTnIPl/1b1DlmUQ85UxzN3ojLqf7ZwTVHibeMX7XAg=="
+  "sha256": "f6efcca39354bfba46d9a6acea566f6d35d86888efd69d7b2e7c806c1d3e5c62",
+  "manifestSha256": "8393526473c2c645f723983cf4c9f84dfc88cb700967b17d942443cfb0d7750d",
+  "signature": "3HCU4EN9FyEUGowN5US8gyakrMBFhOxk16CL53T0Ebmvo0NVMt5Llg6VQ3CE776FaYRi59LfGGBjwbSO6jUIDQ=="
 }

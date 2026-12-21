@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/protagonist_female_qwen_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-qwen-0.4.0.zip",
-  "bytes": 3080517,
-  "sha256": "b24504cc81ce8bacef33400399b9752f0a29958bf992a9530288c793dba83ee4",
-  "manifestSha256": "e95cfdbb592359ccb49dcdcc4fac331c5e92253d78b2732d8f26914f1401bdc6",
-  "signature": "Yc3/CC5gDZ7qxWeS4nCtzUNj27RJyK1W4M6HkKGIzFttU8zzXyStcQgwwCFqvw2tapkvFXdnDaJ4RYWu2eP1Ag=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-female-qwen-0.5.0.zip",
+  "bytes": 3082896,
+  "sha256": "2572b9870db0bec13a792329ebf412fb0afd45ca45a0f11ff35fddd262b63f68",
+  "manifestSha256": "913883cface2330d2e61ca32395f9a467301d90aa630f86eaf193810349fd66a",
+  "signature": "lwwYBHr1SNR27gf6hmY+9BBJ7Xdn9CSHm/51erTTTMgvp95/wZ3SR//PIkB1exAl9zz7yhAJSvu2jFETr0L9CA=="
 }

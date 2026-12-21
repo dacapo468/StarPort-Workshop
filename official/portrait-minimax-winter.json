@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/minimax-winter.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-minimax-winter-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-minimax-winter-0.5.0.zip",
   "preview": {
     "bytes": 18902,
     "sha256": "53442f7ccfe8eb376a1a5fb7872b6954178f56ef04efb344cba36f62eaecd5b6",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-minimax-winter-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-minimax-winter-0.5.0.webp"
   },
-  "bytes": 2770079,
-  "sha256": "80f206349ded05d2a4cb72d8bcc43dbb4cadfeef5ce9105a52d28517c5420d5d",
-  "manifestSha256": "300423c14c73e51eff62cf28112bb65d88af0a10381ac33fd9bc00e99c70dbe5",
-  "signature": "58JMcF7pC7AzvSN0H2yQojzJdifJODHdf6/IaEcsy7aoXP6ejtwzERTdK1q9A3+ioHXg/dt4A1t2/NYUsnQ2Dw=="
+  "bytes": 2772132,
+  "sha256": "e991fe945f33ac553c683c8c2346b5dca61a521c16ea47775e396999feb141ac",
+  "manifestSha256": "048e61e41283d1948aa9ed21a09e98ec116b5091e8bbb2d9e67d5fb7ecdae364",
+  "signature": "o14YiFhPE/7ONUPPeN/UgO/R+1EtfmWngO3qPuULJ1aTXLM9n8mzrBPPSLVdToYWT2bCtylcKyhCo2hvOETXDw=="
 }

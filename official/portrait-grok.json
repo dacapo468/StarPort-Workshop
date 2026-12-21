@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/grok.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-grok-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-grok-0.5.0.zip",
   "preview": {
     "bytes": 23458,
     "sha256": "2ecb4cbd4be66797fdb2d18b6ce35a646c5e89a896573a30d7e19cec931b4c23",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-grok-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-grok-0.5.0.webp"
   },
-  "bytes": 1598771,
-  "sha256": "e4e19d6990adbad8b0cb249c612ff318a438574531ac1f9bc2097f9afc3cfa51",
-  "manifestSha256": "3df6248fea0f0584450b1e3aec9c4711354ad1d8a5045e9a33b381dccd968e6a",
-  "signature": "gpgl4+Sd13Y+XmUNA6MNW9pkM+q3EeAFgZzRLHgJQgKyi0gyfXymwx9w8ghaUIKoZn+6m6Z57mJq5YxNnGxBDA=="
+  "bytes": 1600825,
+  "sha256": "1b9457114fbd3cbb6f63998cfa28d379475a2fbdde99d3c11e27667b4a2dbe39",
+  "manifestSha256": "198e87275fc7d5eded27c5457ef503ffdab336e21d94d4ccfae76523756a91d9",
+  "signature": "AZzhloWAWbipSa9Lrvl0DQn4n4uYigQ8fauteK6hGvSrXEbtqj4FCp9K5go29ra1ASVX0J+FT2blWRFfHOMuBA=="
 }

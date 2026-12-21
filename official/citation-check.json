@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -14,9 +14,9 @@
   "entry": "src/plugins/citation-check.mjs",
   "type": "plugin",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.4.0/citation-check-0.4.0.zip",
-  "bytes": 610744,
-  "sha256": "699872324a20b9f3cbecb014a15e792f7640adf352ff7de49b85fa7096082a71",
-  "manifestSha256": "4fd3f587a78e42129c7aa6acf8f413c064d82d97cfda0eb9f34b55292ea911ed",
-  "signature": "h+pFHJov+SAFeBwdtaiUAsGsj8LnxJpi1DsH1X/mpitQlQ90FAmYWCKUYXmD53k12hYsuFkE4F9mkruk7jjdCQ=="
+  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.5.0/citation-check-0.5.0.zip",
+  "bytes": 611065,
+  "sha256": "64052b42f4f5b02662c4222473f337a9b92a0ab883640b646b34bf746149fd3b",
+  "manifestSha256": "3703f6f16c5e978e38cda1c047e548dd0be59bdf7ae1c971f565fe132f95d67e",
+  "signature": "Gt1Mx1Lt6qzVr8jyFOXCVMToBZCv6GSqmu8JzDex6xqtTwxir5UztTq12/znaxY9mvZ4MDBR7cLVoovt6bCdCw=="
 }

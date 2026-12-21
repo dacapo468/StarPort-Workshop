@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/living_room_floor_topdown.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-room-0.4.0.zip",
-  "bytes": 11227507,
-  "sha256": "450bca6b0874c0b0d483b0f8fdfd518f41f5e75aebea8ecb199fc605ce1c8b6d",
-  "manifestSha256": "975e220ec3b12e948539714cd0a0c0d8e22c5e9d9e55b1602e7b10f4e08b98db",
-  "signature": "kvyZMLRKzD1GUvJLAcqw2jM5UhmoMMiSwSFspl2r1SUXOFrAA3XIUucYD8KeuRkdaI32kSx2QajUBrVpU9r8Dg=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-room-0.5.0.zip",
+  "bytes": 11229888,
+  "sha256": "6d0ea83b9c80eb4da66b21367666ef398af30dce690e392fee1eb061427a0e89",
+  "manifestSha256": "5fbbf4fca00456b34c5a80e1e99e88bc517e1e33370355e944afab38304171ab",
+  "signature": "9rKUqVoL0V0Oa/u+W6wBwU//32LibWCEwdh7pyzr0ttpGoMkRmG5VrLqotHFJy7rCwTNUhJ8U4KyneY9JgvbCA=="
 }

@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,14 +17,14 @@
   },
   "entry": "public/world/assets/grok_idle.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-grok-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-grok-0.5.0.zip",
   "preview": {
     "bytes": 11624,
     "sha256": "a7f7664d567c0a78c6e12d6c6a3ca2065ae7c3c078c7158b05cf4b39b780dc8a",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-grok-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-grok-0.5.0.webp"
   },
-  "bytes": 4233365,
-  "sha256": "1227524bf015bb290672689f2f83aa7b8aba74e7e08b466d9875b5ff8ae79a03",
-  "manifestSha256": "cfb9df9d1b57157ad0bb15ac54e88a59d34204fd060bfd2d64b536892b8909f6",
-  "signature": "AOgALCu6v40lXrt/u3+Ll3qlkDKklEoqgqfRRZSimGjMWFakID7wu7PN74T46d15zmQLRQSEZdPiiW4xtFjLCg=="
+  "bytes": 4235419,
+  "sha256": "7c8c833918b3ba1e710aee6caad142496c3aaf5c921766ab26b18c7e379a7d91",
+  "manifestSha256": "fef26466e05f152ec5779d789edbd13c43e7d7bd34d1a408701efd63fdc2a2e7",
+  "signature": "cHJWOQLaDC7AH6mCozj2ck4ULOw+THREFnfRPr900UlHDijZFeDEUzhU9B4K4LpNhcCP3qfVpYQGkNUlda7tDw=="
 }

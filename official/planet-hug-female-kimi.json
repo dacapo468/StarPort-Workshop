@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/protagonist_female_kimi_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-kimi-0.4.0.zip",
-  "bytes": 3159489,
-  "sha256": "5e61d38138b1a413bf507e9db8c67b556d6c9b02d90db9f59245eea9d5d00b90",
-  "manifestSha256": "b54204ccb7b4c82559e882d9222fc5c016b9b4e3514e9b56af8459c54dd2dc36",
-  "signature": "LIEAj/4C90Z5JkK/btWZq+fzF4NJx+LTlu+BUXsT9jG+Qr1jdlSjUiewTyiXBVTI/dGTO1i0a3I4zZu0z/KdAw=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-female-kimi-0.5.0.zip",
+  "bytes": 3161868,
+  "sha256": "d35a47207d21cf191afd94c55d768b54149772e3213c5342337cc4a7138868ce",
+  "manifestSha256": "456a4c606991637a2a76734d022e2a1dc3448384c6a449d062ef016bc673a794",
+  "signature": "CoxjbUe1M4MOK4LQ518sPBLeS3Cyokx0sTTJUMC2QbhKQ0N/cdGUTboPsFy42ObxAJZwDdHEk2smKjRix+KkCQ=="
 }

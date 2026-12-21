@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/qwen.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-qwen-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-qwen-0.5.0.zip",
   "preview": {
     "bytes": 22858,
     "sha256": "b2302ce365beeadef66e19ee1e8711255e298212527d8c7ba4745c53b9836a43",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-qwen-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-qwen-0.5.0.webp"
   },
-  "bytes": 1682368,
-  "sha256": "1761813b48f2551156fb82ee2cf9149a2b30765e5f52a94d43e7a49da5c1e0a9",
-  "manifestSha256": "683b3fef01276db45646d49043631e8c19b4264bf8a895ab447094deae0f650c",
-  "signature": "8/Dntjtre3ZurPG5WDw9fbqw/bvqW80WWV2Bcxpr58p+UblSKv6dKyIZnUXsK79dbhcHYf7VDKrcQIpO0I41DA=="
+  "bytes": 1684422,
+  "sha256": "7a45c32c0174c3a7df26e14ba6d34c114a1af7d70e951e4c6d5c7dccfd2f3f3d",
+  "manifestSha256": "e1064ddc813f483878623ebe2078090c1aa1eec72e788cc2d67f5f5cb2e8aafb",
+  "signature": "fTvyjJ5JVKgThJx3koclSVXQ1VKl5NbO6HPu8/gfUYN+Dydgc8Qj948UbW+HGUDQgrLCtOERh4vE1qqxS+YWAg=="
 }

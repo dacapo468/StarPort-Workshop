@@ -1,6 +1,6 @@
 {
-  "version": "0.4.1",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -9,14 +9,14 @@
   "id": "computer-use",
   "title": "电脑操作",
   "titleEn": "Computer Use",
-  "description": "通过 MaaFramework 在一扇授权的 Windows 窗口内后台点击、写入、滚动和拖动。",
-  "descriptionEn": "Use MaaFramework to click, type, scroll and drag in one authorized Windows window in the background.",
+  "description": "授权一扇 Windows 窗口或一个 Edge、Chrome 标签页，后台点击、输入、按键、滚动和拖动。支持的窗口可保持最小化。",
+  "descriptionEn": "Click, type, press keys, scroll and drag in one authorized Windows window or Edge or Chrome tab. Supported targets can stay minimized.",
   "entry": "src/plugins/computer-use.mjs",
   "type": "plugin",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.4.0/computer-use-0.4.1.zip",
-  "bytes": 49216,
-  "sha256": "3288e307356da1b44c7971387207c4f8157438fa9223362df122e63347a67c53",
-  "manifestSha256": "693d9b70b47178a61a754b8039c2886816e454cf982ea9cef4f3974c8e9a43c5",
-  "signature": "CVTKNKD7DNTGx0yz0vaZz+dnsk9FkeudAL0CBLo7kJOaiiohooMPaz9odKEY5oRfrVgthNmKokHgjvCcNWZbCw=="
+  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.5.0/computer-use-0.5.0.zip",
+  "bytes": 178587,
+  "sha256": "c32f127ba62da6df9b123628b3ec585621f8f5c3834d3a6f5cc8ae76dcc6d266",
+  "manifestSha256": "2faab8d0a7c9eddb4e19a9f9cc6f86c38192d93c98e22be7bcf777e093efae09",
+  "signature": "cGSrqIdmBs+EB6q2xM/DYalilHfkpoqH6CryHRKEM3jsrOcr54DhKK2gKX1JPNkWa8bqT7HHnLbmRid9UkFnAw=="
 }

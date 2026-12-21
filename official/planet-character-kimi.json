@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,14 +17,14 @@
   },
   "entry": "public/world/assets/kimi_idle.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-kimi-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-kimi-0.5.0.zip",
   "preview": {
     "bytes": 11072,
     "sha256": "90610138b6371d00205cbefebb676607788f777f27e1f173f8e091b4cae66538",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-kimi-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-kimi-0.5.0.webp"
   },
-  "bytes": 4727986,
-  "sha256": "3cfd706ff5c670338a05679b046035be7ef15fd24d2871811e9fad7531bd1a6a",
-  "manifestSha256": "730bd0c2c30c5c34c8ca62683368a84d0f8b7344705edec1118deee224aa0d96",
-  "signature": "3v/6DCaUejSzB4cA5Fek+xp3AtWyrcxQ0kGeJJTN1/8GgunwATJfyzr1M6lHGouH+byiMqBZSmArwXnER94wBQ=="
+  "bytes": 4730040,
+  "sha256": "84ad3846e626538b6b1985f15d5e2786f383b17755fad799bdcdc8ee9308b3f2",
+  "manifestSha256": "c3f06cc5939716dfcb061fa9c4ac097a9d7f2a4251bf6769e08be024ed2620b1",
+  "signature": "xxV+ixlrM8S6Kgm9mM5x+OGHn4dIyCKGgChrMqwA4M/EOr5es7D60M+mrtmFtba7zd6d9jxKcnLkAq/VN29TBg=="
 }

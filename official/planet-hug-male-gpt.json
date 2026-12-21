@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/gpt_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-gpt-0.4.0.zip",
-  "bytes": 2034259,
-  "sha256": "88db684c871e549a92851d6d031d6458d2ec7302a2826ca97a313cdaa505b1f9",
-  "manifestSha256": "07f2bf182d28912c53c2eefe39c235c81c93ebf58842b3d7bf40e62b5e0629f5",
-  "signature": "YIiJlfznYUeH/u3OwyQKczQcvx16W0+1IrKwajaVNZmB7oXUPOcYbip/hMj0lUxAF5fj3owgEIaeEpMM9Sf4AA=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-male-gpt-0.5.0.zip",
+  "bytes": 2036638,
+  "sha256": "0b49b6c47ed0a6ede22caf410bb3b406debae95f9ed5c1f48e88935a356b9908",
+  "manifestSha256": "67214723dcb0ca538777695334fae2fff484210d3d00ab6962a5b6ceecc7f37e",
+  "signature": "2fovBddB9WtNR+Td3t6qIOEVMrI1FkCtQmFCl6IX7Y21gvqcmS8sChluy2W1MOU0pnVRoqlReuc1W73uh918Dw=="
 }

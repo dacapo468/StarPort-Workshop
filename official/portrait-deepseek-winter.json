@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/deepseek-winter.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-winter-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-deepseek-winter-0.5.0.zip",
   "preview": {
     "bytes": 18716,
     "sha256": "05026ef10d379a1b4ea46e190ff94ea4b6ddf4605e7c12875df4388cf9cfbb8b",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-winter-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-deepseek-winter-0.5.0.webp"
   },
-  "bytes": 1563808,
-  "sha256": "49dfba6a74c6983598a365e2060d5d4323abd7d6daa443716e59463e54eb9676",
-  "manifestSha256": "b2ae13eb4808d8840c5df4c5f582d2906173ec5b5f1e697064a88882b29e53d6",
-  "signature": "MIDpbCQTaEG/fMyonsiyUp9hN/zw6HbdDSnIqleTEbSwVM8CNQTFJNtahzcZRoGfEQNUqW4EEPeJzASgm0uuAg=="
+  "bytes": 1565862,
+  "sha256": "40e6e453514663ecee6f4e03624ff1a9c95cc2fb9dbe29ae7f7393b7382d613d",
+  "manifestSha256": "6988bedf7cc66e4e228858702f396f8250a35a685c02e96d2e4945a8c7e3ae66",
+  "signature": "GUGVJB76j22X/qjK76tEYRsdUfjUJHF+InaDJoDtP3PinWn58r9cs7z5iCvick52Tt0nqRB0G02kb3VNUhxrDQ=="
 }

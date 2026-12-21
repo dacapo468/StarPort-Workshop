@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/protagonist_female_xiaofeiyu_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-xiaofeiyu-0.4.0.zip",
-  "bytes": 2848102,
-  "sha256": "88636cf76fdb7becf100ed3653b9f07c0bcfac611a84b87f1ce65b7837cb110c",
-  "manifestSha256": "beeb56cc4f12a58064ddc27e6677fc2a27b753dc6ba0114e6a2d10c6f7762d88",
-  "signature": "0voTikmq3CfvqtwuC3yTH7rAZEDN2LVFtgRnxLE+RVwATkfErWav7uHNR46iBffoWuO/jZfL43actXMNQX+2CA=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-female-xiaofeiyu-0.5.0.zip",
+  "bytes": 2850476,
+  "sha256": "1848d3ae5b2f89e5f236994176245003b09499ad8d8727147d0bb85a0ac1a244",
+  "manifestSha256": "ef746a35317328f39a6ac3a0a6d0b3566d0e76e4559d7c96ef0127241a9228be",
+  "signature": "9h2CKqfl/m98ffxoULPy8FDSAg76/AqntMEQI/s8WkhriGDvJlJ59C4ETOz4373968W9T/QBih2LuVCG6rHgCw=="
 }

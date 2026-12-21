@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,14 +17,14 @@
   },
   "entry": "public/world/assets/minimax_idle.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-minimax-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-minimax-0.5.0.zip",
   "preview": {
     "bytes": 11484,
     "sha256": "52f5a3d2a2c95a1f55d68d5bca3ec77f0437af2bbe9b56db589fe7910ffa38ec",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-minimax-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-minimax-0.5.0.webp"
   },
-  "bytes": 3789459,
-  "sha256": "2972f1108fef7e986185077bd85e3beb9399e808263dc7bd0d5016c0a753bb1c",
-  "manifestSha256": "eca96b8b805e5a7aead8efb3567df9a4a3018850e21a72d0e06546e6f64f511f",
-  "signature": "WD3OMqWc3slY5WHeYAIuHNZCovr0yxcD8C8kZVjpVOBSRm9h/6xZNCxC2ptrmULwUNI34FBvAIhKUkeVWrjQBw=="
+  "bytes": 3791513,
+  "sha256": "21b7d068a0af4d532e095fdd8191027903730d103df3a5b3bcbfbc95257985d7",
+  "manifestSha256": "af010038724afe40146769f011ed20446ce5f528fe62080f185b69e0420a7821",
+  "signature": "8qskOdnJwS3u1yN0eOAL3JvKLuAI3z7ac9DBB9y5A0yXY99FO5QorkF8iaBCcn6dQpnh1aG7AGbbhWE3MGhXDQ=="
 }

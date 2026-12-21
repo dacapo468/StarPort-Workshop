@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/chatgpt-apprentice-girl.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-apprentice-girl-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-chatgpt-apprentice-girl-0.5.0.zip",
   "preview": {
     "bytes": 25634,
     "sha256": "418c4f6e437f7cab9fad2685ff93ab8e2b1926ecbd15dff846bc0856978090c6",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-apprentice-girl-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-chatgpt-apprentice-girl-0.5.0.webp"
   },
-  "bytes": 2005266,
-  "sha256": "a316131d383bcb83cd80fd0f293d497dd647db4499c00f36dabd906163563931",
-  "manifestSha256": "7279b4cfb264d18cd2c6a8e6ed1a581f279f5320b25baa3894b0b0f2c200f38a",
-  "signature": "ec+jXC8+yFJDRzeDXiP5+LSAysTldzwngimkjg1f+zAcMbG15jtZppDm51nQvSC3DHzhlbnmsMPEOpbxuN7SBw=="
+  "bytes": 2007320,
+  "sha256": "5b61ed93494d9a28e0110ecbc3b690cfb4fe38cc51901a11b6cc8959398d531c",
+  "manifestSha256": "c95b8025b0329f9cb50b2edc9c5bb642e0d392a3a710ccb886fd45767c2d3c59",
+  "signature": "No2peZTWHtnSf72oY8aAbE57gc0qVHErUDKULLegP2hB6bUfP0kinxcHob3+QWfE7FJqB3GWg8SpviKlBNiRCA=="
 }

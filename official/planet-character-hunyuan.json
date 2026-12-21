@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,14 +17,14 @@
   },
   "entry": "public/world/assets/hunyuan_idle.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-hunyuan-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-hunyuan-0.5.0.zip",
   "preview": {
     "bytes": 11840,
     "sha256": "a866a9f5e7485de8086ed27c6fda5a2e772a2ce265b10071827ed95d3cbbc255",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-hunyuan-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-hunyuan-0.5.0.webp"
   },
-  "bytes": 3992008,
-  "sha256": "cdc3b4c8e161d571e68e4f2121805ea1d1b65ebb2700bbe46e2c2ffc6d4e4426",
-  "manifestSha256": "edbf439ff4c6d25d800c3f26fc8e0f815c096488360f1e085afb24f3baf4bce9",
-  "signature": "flEJuhzXhWhPBqYUqf/e+LE90FsBqG4ZNEeuW8nL/sqGd4uc9N+RnZIRdV6U8eFdWzQ+aC6lw+0/6qZca7YqCw=="
+  "bytes": 3994062,
+  "sha256": "7ca6f651597bbc927c5f09ec35150dfca1a3092f3e7c17d301a28e0636326ca2",
+  "manifestSha256": "50a7e1874a92d10d564718aa48e1fa74d1fa43f26bd784489cf361100c27e000",
+  "signature": "RQQqGg+oCnSks0RvvfOvANXDWq+CWNw8ZBeFm4rKEQw4lp362Q912EnTcP0D6nKpTjjWtEOhG03P1i2y15p0AQ=="
 }

@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/protagonist_female_claude_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-claude-0.4.0.zip",
-  "bytes": 3091872,
-  "sha256": "f1976afb66725126d6121fd3c0e2697414a814b0ad60a3793dcaf92fe1dcdf3e",
-  "manifestSha256": "9e8c83c13be50a8d73874a1b31bdaa5c5784c0b5286f4c3a15af3f59887eb010",
-  "signature": "WR6mN7PuXXbUacfeRMS4gyCx8dCA+K9Wyw1mfs0qqFVmYn8P8zwjkDo3vsqbaAo+UnY10ZC+n8NbwtrBCLw1Dg=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-female-claude-0.5.0.zip",
+  "bytes": 3094252,
+  "sha256": "f73d8a83ff33a9bdedfc321afb61bcff0ec64431fe9a284e67cea5a702dc0525",
+  "manifestSha256": "969a4c3d15b8306da945156fd76c83c10ed374581e2b60e83dc44cb5ddb9110a",
+  "signature": "ZfevK6i0oQ3zw0C6pF3b6hk2znHoqKphXETySgt+ubv8Fs7DLEILfeJYJLdCXu1+MPj5zrSnw9QxamBqX0VoAw=="
 }

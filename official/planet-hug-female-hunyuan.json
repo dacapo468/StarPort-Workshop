@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/protagonist_female_hunyuan_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-hunyuan-0.4.0.zip",
-  "bytes": 2978072,
-  "sha256": "e3fe4063b48f758af1e11bde627e9b96bf932c8a6c732051e302b1b5e3e5b02b",
-  "manifestSha256": "7f8a535a8313788d3721e9b2074d90721cdf5432f6cf83bcd313538623ba1f03",
-  "signature": "CtnUyoSjUHSvSsvo/Dq34rKzHbGslSADnK6Tl7vvmn6+VSfB4dBlN3ROPS0HdAo9dt006hBK4V+kURp7Z+mFBQ=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-female-hunyuan-0.5.0.zip",
+  "bytes": 2980448,
+  "sha256": "34d76dc9523098b682508b1e818df608f28836a9f170510f3e82eff181ccf578",
+  "manifestSha256": "340a36257594dd9589758164fc9c42f53a93b6463f6a5ee127cf22d401f5fba9",
+  "signature": "Q9SVqg6Xwyl0+g+TsQsm/NVyh8dgsS6kXtCnnJGOzc6r+bmjnKkIPOG6NQ7mrolruaa7GEEZLxwNQKGrGu5sDQ=="
 }

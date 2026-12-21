@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/minimax-apprentice-chibi.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-minimax-apprentice-chibi-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-minimax-apprentice-chibi-0.5.0.zip",
   "preview": {
     "bytes": 17402,
     "sha256": "ec008201330c51b812eb720cda30408c45e41421a05a5dbd88f5958afe135759",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-minimax-apprentice-chibi-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-minimax-apprentice-chibi-0.5.0.webp"
   },
-  "bytes": 1342384,
-  "sha256": "158d60847bec76e45568f9c539731ba6c28b5653983e49fc5641a2089fb0129d",
-  "manifestSha256": "bf0662b76c320b8562b0f9933fc0a985ba3790676d1bacd2ee5591f5bfe95b45",
-  "signature": "P7TCJ2Lbr7Ny+k5BIIZ570cAO6qnu8ycJ4znCScR9mirQsRNHAEmhMAMyIsTiG6uE2ycaTBhl0U6Qx3uQaXdBw=="
+  "bytes": 1344437,
+  "sha256": "1dbdc861536b55554faadc7d99af9287e5bd37b50e9f8e20860349154e2ea0ed",
+  "manifestSha256": "844dcdd0ed85f274d041f6a4cd015b1311594f7e7903c4401542e8c0d7518f29",
+  "signature": "RDJWKnoNyPs9JnSIPB6SEC+8Z4IgPFQWHt6xc5jIEyZC7jbJu9aGQ8LhYSejBpzdc2UeuqtCj8I4ibyww9TcDw=="
 }

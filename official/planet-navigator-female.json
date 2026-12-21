@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/protagonist_female_idle.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-navigator-female-0.4.0.zip",
-  "bytes": 1923777,
-  "sha256": "e930651a6d868afd71aa7479c98cc8392ad772f290a281d7f74e59a0cd68f993",
-  "manifestSha256": "4ae6489fb2f1ea19d67069d539b645411ee19566dfe5435354fa92fa9159212b",
-  "signature": "XWVxdgF0/p9PLF2iByW+6oE5pvc3yOXnV5x9tG/jW4Y3Ln/EQbV85+sYhNzx1fOaF1SjI4fPx1Dw7Saignu7Aw=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-navigator-female-0.5.0.zip",
+  "bytes": 1926157,
+  "sha256": "146fa857ccd05a1a0b3c7d1b2500ef425a46380236a23db41c3f2ffcaead3c89",
+  "manifestSha256": "f46bddcf3ec220de835118eda00706bffcf3fd0e1e5caeb0a9f9b593cef07ffa",
+  "signature": "daC8DpQlV/D9gVJ1PkAJWqmsAxGTmIiM8okn+7oUu+hvw6qHx+p034bRTyd3xDwBz3qyRwc8YOjVMA9+5wD2DA=="
 }

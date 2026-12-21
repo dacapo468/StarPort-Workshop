@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/glm-apprentice-fox-girl.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-apprentice-fox-girl-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-glm-apprentice-fox-girl-0.5.0.zip",
   "preview": {
     "bytes": 20374,
     "sha256": "38b63f04562e2a45fe8dda4a7ac8cac3bf266e45b7c00fb6422332432eb0449f",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-apprentice-fox-girl-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-glm-apprentice-fox-girl-0.5.0.webp"
   },
-  "bytes": 1935153,
-  "sha256": "7ac01e243460dbedc267f6cbbb96d4f33cb31ca7cfae8cb7cb45149777a6ab97",
-  "manifestSha256": "d05f359436a03801bce9a71350a05b6cf5aa2237849e3059e0cf5250dd2bfb17",
-  "signature": "SakwJioLDgRIXHl6XvGa4YyrA8uhAzPvS6u0siMNrJlYJPJ8tnlBQTZmyeUXtbQAEl08E+2RcJ4xtuYdSnAvBA=="
+  "bytes": 1937203,
+  "sha256": "ae40e7b9182546007ffba6094c32f0717d3ce69a49568b40808cdbc41213c8ff",
+  "manifestSha256": "61fec6c078a4be5bd9cf41b8246b7c4dacaf6ecde54072f3a86e998c8785ea03",
+  "signature": "kxSxMEvl9L/wN9r5rUmF58eSUpPo9ih1/ifW9g+/36IETM7r8lhFjUkNbFuiYxGMCyvqJH3io4+YgIO4A2qEAg=="
 }

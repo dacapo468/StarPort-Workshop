@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/gemini-winter.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-gemini-winter-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-gemini-winter-0.5.0.zip",
   "preview": {
     "bytes": 29298,
     "sha256": "3be3e894bee93a1cc3e9aa7ccebb4e3929ec4ee2ae806c2cc81a133ff7cb116b",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-gemini-winter-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-gemini-winter-0.5.0.webp"
   },
-  "bytes": 4024840,
-  "sha256": "bade0007ebc2a85ed8ce92aecb4286e53563531fd9e1f5b19428c65a3f155d63",
-  "manifestSha256": "e6f0ddc25fa1bb8fb7b68e3a475f72629d6b42c57b6fcae74bc4f09ae69ae885",
-  "signature": "+Ed6C5L5hANs4pZIO8qAr8OsmBU04rMq4qCVz8Jw/IDSKNprwuCmYWCL+xm3Hb+6k9ryYMEThvmcsmHayngNAQ=="
+  "bytes": 4026893,
+  "sha256": "a3a0c86b35acc150aac3c57514a450329e1b9b864b6af138fc581f7b0f9ddc6b",
+  "manifestSha256": "10e83e5ac361ce16f0173ac260f8784aab38b9b3d540332b3a5a0e40b9308bfa",
+  "signature": "VOwSpszscL3GhvJEG0iyFHC8cQxX5t8ZzopUOyMWk6QjafmC6pd7ZDRQQQfuBFYGdGgDnVoGBd4NWySYuZpICA=="
 }

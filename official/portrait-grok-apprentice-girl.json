@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/grok-apprentice-girl.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-grok-apprentice-girl-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-grok-apprentice-girl-0.5.0.zip",
   "preview": {
     "bytes": 25604,
     "sha256": "293aaf66f37d37afe1b16eea33cd39a494395d1db1559e7ee638f267c24b90c2",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-grok-apprentice-girl-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-grok-apprentice-girl-0.5.0.webp"
   },
-  "bytes": 2051060,
-  "sha256": "611204bd11e2c4f7e2a98d1c49d35a01e59ab81c4c79c47a54503fc7335549b4",
-  "manifestSha256": "14c224434f4cc7583973435072e113fb917e0527e75f5fd6799f82d447ad8984",
-  "signature": "g8DsiSOJzOOifecy468d4puQXQH5AzjxnsxlPp2E8cvuIdzY35IJ/m74VeRalikbIg+AU7ncWLa0OK1zXTvSAg=="
+  "bytes": 2053114,
+  "sha256": "61274f06d4d83d8352abed86915e66d429f4a42fe18e9acffb0dc8769a7ea0d3",
+  "manifestSha256": "213cf4322ef94f00fc36cbf8aa833c45106c8f9e3677596b61d9aec88fc2e31c",
+  "signature": "L5RjgKhDMX99htLZIGN5UhRHrEoQJUyyWqyhOlicAYc31QlOWBXWwdJbKqUHbf4s/QKzOUNbRT9uDxDLMAL+Dw=="
 }

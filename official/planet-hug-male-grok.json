@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/grok_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-grok-0.4.0.zip",
-  "bytes": 2256476,
-  "sha256": "b4de639b24cf6691af345c04d333b297a6fb9003bf941f57e5df90b30b140e18",
-  "manifestSha256": "64ef64a9593fc24166de341b8608863c07cdc181bf4880cda7f7920c34a25021",
-  "signature": "l9s/1ACSS48GzwI0oFAFOZtfNbanoNE/CjbAWGcWb6zZIffShJOVeuTEfbYDCZU2HVnOtRknGBLdUF0k+cgeCg=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-male-grok-0.5.0.zip",
+  "bytes": 2258858,
+  "sha256": "7b455b962c28adf77d163edf23301edc2c16d3a5a8318a980e2356fb31b053c7",
+  "manifestSha256": "1af512df33efd838faa54ee383244c9f8f24681c1e6622aeceb61470ee672e0a",
+  "signature": "1Afc5uZlpJvsM8JA2Ci7KCt2Jyw/9NDc7PaPvNWHGxdsPUeH1W+6kY+T1lVCnxHyk+yzZTIAuqUHDOExDiAFAQ=="
 }

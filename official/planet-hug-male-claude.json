@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/claude_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-claude-0.4.0.zip",
-  "bytes": 2248040,
-  "sha256": "600360a3ccace9c83db09f7dba81f2df64aedfcbc89d3652d7c7af381c837d3f",
-  "manifestSha256": "c60be272b738a15a6adee0ccfd270e6a46733c27da5c9caac614c955ea803f1d",
-  "signature": "XZKq21Q9fBtlzxQU7Fsfpna+0S/wNq/523bXKcsBwZlHuKHgFqoxqh7en2uOerEe/OE5CmVFdPT1qpbweDH6AA=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-male-claude-0.5.0.zip",
+  "bytes": 2250420,
+  "sha256": "4a0bcb49c8f55b8d7bce6c3d35f2e0cfd9ab76e96992d08cca0a73814d59ed69",
+  "manifestSha256": "897be50a91658aebad21fc7c47c1005fbb220ff6fdb87af22a9482d2443a0c5e",
+  "signature": "Gj/7aay0N8kEqAsoyMOozDtEC0qh4i6Q49pnx9lZN8L3fRVSedksiNDcX1HtbsB3d4LQOjVEiF4Ies/xByQvAg=="
 }

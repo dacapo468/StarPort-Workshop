@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/minimax_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-minimax-0.4.0.zip",
-  "bytes": 2152197,
-  "sha256": "cd987a29ca35bc4c8899543ed6e875084c4cb81aeed0ec0491afa685c7bff228",
-  "manifestSha256": "f877a8b684bfd7c5c7ab76e634b6a4599a0a5abdff08ed68cb706cfbd3a63106",
-  "signature": "ch0XvhRZhB2E/eEx8uidYx1NZ8EO70UGcxalmpL1UnryRNiIPy/pagfKSOrmf3EEHKJNuljH287NA7WxUs9kDg=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-male-minimax-0.5.0.zip",
+  "bytes": 2154578,
+  "sha256": "f05946ae7b7c9ddce133c2dc5acf5fb375df3c048258e0eabf62f311d94f2623",
+  "manifestSha256": "3414939dadd12c2f459311de34390391a707c43ca304aefefcb9edee381ececf",
+  "signature": "5pGoDisbdIS8ZpRbWFsh70AMhNmp656l8zTPTGHeFF7MA4doqQHgiQWYj79Z1en2XzfrD8jQZtRlfRpqVaEtBw=="
 }

@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/claude.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-claude-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-claude-0.5.0.zip",
   "preview": {
     "bytes": 19496,
     "sha256": "26a4dfe2736d1d244ce6b044b421c18e9d85505bdc6756784862f911fa78631b",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-claude-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-claude-0.5.0.webp"
   },
-  "bytes": 1613309,
-  "sha256": "8c2b225c388f53c4e8199b24ec28b1896b8a6f24fa0f4baf0f11ef51418037eb",
-  "manifestSha256": "3acad2270112b41ebd6df12199fc40eb985f18cd4448fd4b311bfb167d5dd43e",
-  "signature": "HrLiLac2g9dVzpurdDz6Ss5dYObIZa3SUdvoDses1vwpwMjkAulBkqN9nipEY/VRupjqI84OOPZDEkvAmFzfBg=="
+  "bytes": 1615361,
+  "sha256": "074874e54b8a619809e7e75d4be4ab4d4aff8c689c8d17df4d818ddd7e4704d6",
+  "manifestSha256": "c68f9fb8a8a665b0d1cc5c771a4c2b8902e9d47edbfcd13b33b77114d3adef74",
+  "signature": "ssdkCCvmEbKP0k2StzJGlUx/d9clrP8S1D1yCR0IujiEQjfsYxyKvwZu+6gygf0z4zxwcxNShJRi4Uvdqn3EAA=="
 }

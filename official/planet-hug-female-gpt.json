@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/protagonist_female_gpt_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-gpt-0.4.0.zip",
-  "bytes": 2895502,
-  "sha256": "8ae05c4cb35390471e3f52faadcf709de7ea4dc522d3342491c5fff01c3d1bff",
-  "manifestSha256": "b2c425a16b84142fa529cfe76eb84643bb87859bf8ae993220066d3b93fba3f9",
-  "signature": "qenM6lUEsG4zNR1/z9LNupPcWmwOjPcGFADiUmOAZ7fYY/ZbiZ7tjhLR0cJdqtkpXE/VeXpfz4hYxUPgW7lSCA=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-female-gpt-0.5.0.zip",
+  "bytes": 2897880,
+  "sha256": "e30ee413fcf21136bd6cba8f6dbc4eee119efb4a68a4fc4c4fa77d42a4db60b4",
+  "manifestSha256": "b06581e15ff392c6fa5282730e4e52252e0382a1395bf4d0b697927397f178c7",
+  "signature": "dHnclw+Dydn4+9972NgROHsUJlh/Emq9Ohyrmqdme87WcWgcBiL9unX5rupVJs6yxpOwrWwvPZxLJFmaAXLkDQ=="
 }

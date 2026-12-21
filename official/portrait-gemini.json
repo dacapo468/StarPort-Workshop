@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gemini.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-gemini-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-gemini-0.5.0.zip",
   "preview": {
     "bytes": 25992,
     "sha256": "f85613501ba2c96492d9532d6df45537cf9a71cb49fb054cc4653dcbc63900e6",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-gemini-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-gemini-0.5.0.webp"
   },
-  "bytes": 1507299,
-  "sha256": "efa2d28bf9c1482162745215c04ebec7c35a2845d4d846b42ab616351e40d901",
-  "manifestSha256": "2ec72fca7a12c7830210a2018bf884f0a2cf4e3d6794f003c585c4e766a0bc7b",
-  "signature": "PIiS45F6uuDsfRV2aYJu7gyXy7udrryzv2sauly6g8GuQmGjHNk/Av0A69AIa/vXc3hbjx2wwt5mzRcE17TTDw=="
+  "bytes": 1509353,
+  "sha256": "dbffe1fb519529841bda04b082ab3679313ff9d2ff77a764f84453ac3c86bc85",
+  "manifestSha256": "4528e29261ab405e017372fa2813f4dedb596fcb2c37c0fa975742f6ef023ab8",
+  "signature": "90Pwx/JTbx/wVkDyMQapfxr5NA1IehNLTk84ZzUHjNybrbcJb0cNEQ1y1u9AzB94lDKQkDlLOI0fqlnDyiq4Aw=="
 }

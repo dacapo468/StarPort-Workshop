@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,14 +17,14 @@
   },
   "entry": "public/world/assets/gemini_idle.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-gemini-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-gemini-0.5.0.zip",
   "preview": {
     "bytes": 11674,
     "sha256": "49e08e75234cceeded201602f2c78536763c24e5585d05ff4e4553dcf8326071",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-gemini-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-gemini-0.5.0.webp"
   },
-  "bytes": 4610525,
-  "sha256": "8a4238ae28f6dc55cafd9c359e2c874939e4838dd61cf55f2f17f7ec49c5ce05",
-  "manifestSha256": "eaa31fc992ace6b1f65aad63f1a826b72af7159f50f42573f4603a2d6636321a",
-  "signature": "ImyvMx6AcONNBTzKdRYoPcCM8Z8D3f3HcutugXXYJ4tao0RA4yzLWcXAsZs+SGesXG0qgZbV7HpimdETY6mCAw=="
+  "bytes": 4612579,
+  "sha256": "69222c8f1097e2840e08b0e8dc674ae0b9871be708c64f96c079f990c2ed7f85",
+  "manifestSha256": "96b5c8247af1e566e86b6c9fc75596fe7877a11cedc1472bf683e834712d0b09",
+  "signature": "2QPnYa/3DaQZ7Po/q3j7pbEP6lrOHi3rl54qkG6E96ovaX1uXFUoZghsU5lVm4xDP4Rtt5kUoSjT9WjEGgy8BA=="
 }

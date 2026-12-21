@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,14 +17,14 @@
   },
   "entry": "public/world/assets/xiaofeiyu_idle.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-xiaofeiyu-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-xiaofeiyu-0.5.0.zip",
   "preview": {
     "bytes": 10020,
     "sha256": "4db39a9ded4071eab586e6a66b0753d1c6bb7d75b6c9a2b42292cdf2acb41eae",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-xiaofeiyu-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-xiaofeiyu-0.5.0.webp"
   },
-  "bytes": 4573825,
-  "sha256": "ffb9c79e6fd23400a1e6b1175491e7773d7810a6bcd407acfb37a7636b7463b0",
-  "manifestSha256": "1fa76eeb15986c580838b9c840e0423ceb4b6f86adfdf04f8c449de5a3875ddd",
-  "signature": "8wsvgsphuieQegwyr67fMSxZXNet/1AZUty0wP5tJaN1QUWmiwKZCS3qSIsnBmzH85EN3Ju9EIiDcoyp47dXAQ=="
+  "bytes": 4575880,
+  "sha256": "2b9829b0e08b0a152956af517d9e0318701bd88004bdd3a3edd691297c46f9c0",
+  "manifestSha256": "935e257d006e3e536a65777e5013c598a2192d1e17adeb78b36cfaed6cfcc771",
+  "signature": "Crfi7Zv/1DlIexX7/dcXFGmrqPdElaG9CS4ePOtd24mn4rYe7pfRAsF3RImdjj19mdjuWBY3H0yAQEC9r8ZiAw=="
 }

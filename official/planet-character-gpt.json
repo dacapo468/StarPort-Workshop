@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,14 +17,14 @@
   },
   "entry": "public/world/assets/gpt_idle.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-gpt-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-gpt-0.5.0.zip",
   "preview": {
     "bytes": 13402,
     "sha256": "36298939baaac6e645a237078f74a682aa457d35a2231639c3ef740b32d73a83",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-gpt-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-gpt-0.5.0.webp"
   },
-  "bytes": 4538116,
-  "sha256": "f7c4bc91d52af825aed85e1537442b402d2313cb555ed045d43b4fcc6e6a0f96",
-  "manifestSha256": "1be2f2dfcd5daa1bf05c67e84bc0c8eef12784b7af413caa2af5e6b16d4b0693",
-  "signature": "dFsXV5pl23xVqJFwhIuCRQnNzOrApiUMmx6Zyq8ekwlkxfHc2Fxm3DapzAyP5aR6/u6aoAQKgIoREF7muvo8Dw=="
+  "bytes": 4540167,
+  "sha256": "f304dd0769f4a03bc56acb327b656319b33b0b2d178158cb2d3b45df4c3e145a",
+  "manifestSha256": "684f02ea64d25ac4d8edb2fc180ee83ed6f7aa078efec17dce6720949780d1bd",
+  "signature": "imaUrp+wwZ4EuNVbdG1nnUkcXYFT8Ypj8gmIPYH3mHTBTclIF+f0HcEQm56OFM16xrTxXIM8H9JQCDNvsZUtCQ=="
 }

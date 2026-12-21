@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/gemini-apprentice-chibi.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-gemini-apprentice-chibi-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-gemini-apprentice-chibi-0.5.0.zip",
   "preview": {
     "bytes": 21854,
     "sha256": "c02bee62f0cd116a5ef91c8c335c26bd4176fc6904be1204be1889333ea219a1",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-gemini-apprentice-chibi-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-gemini-apprentice-chibi-0.5.0.webp"
   },
-  "bytes": 1795905,
-  "sha256": "5367de8e4b137b89be1ed307af1da0b604625fa3f4e658229b9844da4f865c73",
-  "manifestSha256": "ac7e63958f16cc749cab42bef9eca746cf527662b2f5c7d3cefbb2d468c613cb",
-  "signature": "TcME5QoLv0AhMBJ7kJ+Y+S7HOH5hbae93UrZK5/Sshj9bTSmQOq+KXtyP4RPEfhOIXmat4AktAk7w4Ei8rizBw=="
+  "bytes": 1797958,
+  "sha256": "4222104b995028493b5dad826785abf6b7e620aaa0a6f2a7081ef19fb7d74d4d",
+  "manifestSha256": "7f3dfdff1a2547fc103eac943de6f90e38a4c364eba8ae3085298c21c4072009",
+  "signature": "0rbCLkNuEaSy34aHXPZWuZtuitxPRPkJOcR0GbQUpKAaXd8tooXVetDacaS8uHZEsyeuzbBI4KVY6GpmaBDoAQ=="
 }

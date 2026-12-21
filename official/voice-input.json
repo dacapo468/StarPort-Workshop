@@ -1,0 +1,22 @@
+{
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
+  "capabilities": [],
+  "dependencies": {},
+  "author": "StarPort",
+  "license": "MIT",
+  "discussion": "https://github.com/dacapo468/StarPort/discussions/categories/plugin-showcase-插件分享",
+  "id": "voice-input",
+  "title": "离线语音输入",
+  "titleEn": "Offline dictation",
+  "description": "在自己的电脑上实时识别中英文。首次使用时按需下载引擎和模型。",
+  "descriptionEn": "Transcribe Chinese and English on your computer. Download the engine and model when you first use the microphone.",
+  "entry": "src/plugins/voice-input.mjs",
+  "type": "plugin",
+  "source": "official",
+  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.5.0/voice-input-0.5.0.zip",
+  "bytes": 9738,
+  "sha256": "757700e65f9c2ebb3371588bb4ed48635d94961d0e658720be6ed124ef7260e3",
+  "manifestSha256": "632d70439b6ce8d0bc7e8671a3bd6635f6da2315585046e665d2b2c1989f6407",
+  "signature": "PwW2JWtmX0xSca4pioenKzhsrXcv6MUR9sbV+ZoS483lSEQSx971hziP8gFE6jfyvDfkFuB1PLq7JSCRJ64VBQ=="
+}

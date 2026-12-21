@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,14 +17,14 @@
   },
   "entry": "public/world/assets/glm_idle.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-glm-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-glm-0.5.0.zip",
   "preview": {
     "bytes": 9510,
     "sha256": "1a9739d34039b13a3fdb3571bd0fa884b5ab8fd933dfbfc687826122ca7597d7",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-character-glm-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-character-glm-0.5.0.webp"
   },
-  "bytes": 3689935,
-  "sha256": "c04aa213fa41986a10bbd47b4d8476f4a8670b26ac7b52b792bc71012f58dfb1",
-  "manifestSha256": "0f0f2c8a64086a5f595b68cbaf02256335a7c3bf9fbf7faf80303ad38113a477",
-  "signature": "ulOrMgCmBU/LbKQSevEnpjle06r1eqHptQNkhpxBaEdRVLZTJAYc2+Z0mGrrzXrSEvDIJsgZgyL4waYBUSFGAQ=="
+  "bytes": 3691989,
+  "sha256": "97eb34e1d130979910bc65b02acdcbf67d515caf7cc1da69f2c860672b2aa96e",
+  "manifestSha256": "36a5f26331c8eeb7cd41635fb923b58f3e24e289577c33e918514423b62885c1",
+  "signature": "gq6lw0tBIT0t5QJJTL5CV04xzpqGZrwhkAWnjBBZVk+trLP+Z9DEafvWvi7Q9eAaG5qXn49ATbE/ZbCrIlGuCQ=="
 }

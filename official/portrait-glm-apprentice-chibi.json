@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/glm-apprentice-chibi.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-apprentice-chibi-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-glm-apprentice-chibi-0.5.0.zip",
   "preview": {
     "bytes": 20666,
     "sha256": "05284e6337ca00e4cac99acd03a70500ba9292d24088e2926499f07b87e6519b",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-apprentice-chibi-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-glm-apprentice-chibi-0.5.0.webp"
   },
-  "bytes": 1869675,
-  "sha256": "00d825afad1b95051253056e3dff8956fa2d5e99c57810f6b28dca7ff6557d89",
-  "manifestSha256": "5f1083f15c547afd484f669faa98817ddcb57016777542fce630fd0cb21d9d80",
-  "signature": "MFuSj0ivux29xRJaf6qLlBFKhMosYbl8GOoFB25+GPWUwxLAB+01ZG0vkP56EH3XmdX9dHJOtT3fPiA0EQfSCg=="
+  "bytes": 1871728,
+  "sha256": "144f4b92a57cb14bc5649dfb2dc0c78c6673470b123c3d98c5a1d7eede1059e5",
+  "manifestSha256": "80c3548adc4067c810c3231dfa42b6be5b2d8ee45d65fee734b81ea827ea01b9",
+  "signature": "qkIMRt4u6gR0gI+p9+fMVjENbPjh1hFYisZ3e4huogcan+cFVDO0e5KyhiGkAiSb+itVdN39zBP3QKWofe6OCA=="
 }

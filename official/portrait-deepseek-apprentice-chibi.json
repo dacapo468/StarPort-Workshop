@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/deepseek-apprentice-chibi.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-apprentice-chibi-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-deepseek-apprentice-chibi-0.5.0.zip",
   "preview": {
     "bytes": 19800,
     "sha256": "ad634fd001900648bb8bfd6bf92c28f7199fcbe30f4f58ca045ceecfb938add8",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-apprentice-chibi-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-deepseek-apprentice-chibi-0.5.0.webp"
   },
-  "bytes": 1631041,
-  "sha256": "c23e4c95b9fa21bb13ee284261cb1a684e41bce85469c6230aec3dbc36cf9f41",
-  "manifestSha256": "d7b3a77a44626ddc9b424371d22fe071b25056545596c002de6eacfe68994a8f",
-  "signature": "TClogVq2e+ZeJbDeP9rcxotlEifzkNHAlz+bgZfp9uzEWmz0nP8e4W3snSt3Rlgf6/9ERPfZ7fS/2vVvTQxhAw=="
+  "bytes": 1633095,
+  "sha256": "1eee20534d4ded54b6668a2edccf9f34543bcb0d2e9b9f0f7454ef3da8ed575d",
+  "manifestSha256": "abda219e2d9109d90027d0020798ea6434261db69b44a3d61f8200410392e5e4",
+  "signature": "66Whu8sbbUZ3p3f7+ky/39+0+j8HVpzPNzOUKwdc0ISctcA/IyaImGU9BY7FjrQWY+lMvLJfBpG5z+mL/2HGAQ=="
 }

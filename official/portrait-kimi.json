@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/kimi.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-kimi-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-kimi-0.5.0.zip",
   "preview": {
     "bytes": 24448,
     "sha256": "fff1be85518ca7fb9a8b6bf60bf0119fe62b525c5c14235385c026866127f29f",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-kimi-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-kimi-0.5.0.webp"
   },
-  "bytes": 1765396,
-  "sha256": "8f924d02c26f0c44b12db0dded5e90a2751865bb9baf4e305b84170052666a69",
-  "manifestSha256": "2ec5844ba55e6b37d867023604e99773ddfbe5f9aebee08200c79300821bd530",
-  "signature": "Owduc2BKedeebvKDIrhx8zyYhwOf6njfcBPkulrTFejC7gi9afioCUIRf+prZpswKhHIJlQ2bLTtfw+m20LTBw=="
+  "bytes": 1767450,
+  "sha256": "2a86747f12d9e62fefd98e1faab4bed815b65cf033315b14021f4f40ce7efd77",
+  "manifestSha256": "6c09d13744b2384b2151decd1894436b103a4da269e8ab10bb041f3a11897e27",
+  "signature": "7imMoz9EODua5XyHI8Rpr/VAdIEHmepj3MdVx/uHFZtdVWp5npSHMvUANnEgI4x+pxPaE7BJVhioBDigMHEECg=="
 }

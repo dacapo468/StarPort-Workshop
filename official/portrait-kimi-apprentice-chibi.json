@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/kimi-apprentice-chibi.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-kimi-apprentice-chibi-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-kimi-apprentice-chibi-0.5.0.zip",
   "preview": {
     "bytes": 21928,
     "sha256": "e23495afe7e3630c39fa4dd331a85d42cf67889a8b3c96a922088ddc5d2035ed",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-kimi-apprentice-chibi-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-kimi-apprentice-chibi-0.5.0.webp"
   },
-  "bytes": 2029412,
-  "sha256": "b49f79350bcc565e9d066145a7eefc77e859e3d8e17e451b0ca02248f8100c63",
-  "manifestSha256": "191b17ebd2de133c70da668f12d50d0371d44d0f5f7ffcfeec43269070c6d0de",
-  "signature": "FR34QsWar9bnIbIHmZjoDMt57Ltdn+MXfbklT2n/UMioS5dSTtqOyzJV/6on5wCChD5xkvs4P2shbcPtUtA+DQ=="
+  "bytes": 2031462,
+  "sha256": "72bdc2bb6155ea2f254d2f92a202c3683892e70832905fc99955c1d1653c6f6b",
+  "manifestSha256": "39cabeb9defd288675dd998ac38a0c1e1d9f9aba9ac4448c4c1ea16c6e486d63",
+  "signature": "SyYac2kVeb9qt1G6Pbz2KAw05xgw1cNIhB73fxPO0XvuUrXguCoqpgjXrYTs9jfzW8k9lACtaSvYGiEMBeFYBA=="
 }

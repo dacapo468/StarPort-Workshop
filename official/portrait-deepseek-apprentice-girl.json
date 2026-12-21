@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/deepseek-apprentice-girl.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-apprentice-girl-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-deepseek-apprentice-girl-0.5.0.zip",
   "preview": {
     "bytes": 22282,
     "sha256": "76ad7991f673f4281d2dbaa87a1d5259e274b5b7a09a4f434d5250a0ddceb1e0",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-apprentice-girl-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-deepseek-apprentice-girl-0.5.0.webp"
   },
-  "bytes": 1761062,
-  "sha256": "4d5c4273f6724f781ba7a075c9449f7c52b2a9747c8ba7535bcb1737271df6a6",
-  "manifestSha256": "e602ebf3407e40c211502c49307501aaee2968e7ad79bcc5d8781cd687e63d3c",
-  "signature": "/r+/qhBtTDJl34qra3EqbCz20uzGMTn3WkgusU7+2YoSxeXfCAaUVqsn8uOdAboYai598koIxOvFXf0E+HnLBw=="
+  "bytes": 1763116,
+  "sha256": "6b60511677406ecd8581078ef5015d4902d0433c78d8d786a9ca333a555395aa",
+  "manifestSha256": "1d80351bde492a8454d61781b321b1e6da2f15df285addf17e4c18b63aafacd0",
+  "signature": "UkJYpW0+njl981SB50pZgOLeD5yRqtheGJ+S7N2eAhwTh/24Y8zaLhboKT6Ga6np6HISdUagOT3jcktqvHKkDw=="
 }

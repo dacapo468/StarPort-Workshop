@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/qwen_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-qwen-0.4.0.zip",
-  "bytes": 2434877,
-  "sha256": "678152425c4979697aaa345ab2cb8349a6e3368f715ce50bc6abb8b7897f0206",
-  "manifestSha256": "ea0a07aefbbf14d7d200de82f08aa1cb9ae90333aac279c685e10f780b73e437",
-  "signature": "GqBrLplpsQssq1ot66+76kZzxouLvhsTmMxxMz6N33Dhz8cuoAUZ6vQv/fCMk0LMSvM+9jEnwRTLJaPqO1LtBQ=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-male-qwen-0.5.0.zip",
+  "bytes": 2437255,
+  "sha256": "da0455eebe98d3100b8fd73f8903b28f39e835f472016b877f1b98f92b4650c0",
+  "manifestSha256": "03cae6e42fcf64a391256e0360182793442bfe616bd44b7a5200da749e7ac1bb",
+  "signature": "MbgKCNqnyFpo7gaer3Jagf9rVjH3LLv295U4NAQtwUy3hBSjPosFflFS3Rw1IjaxyI6kSVw77QWKdsUW2pv4AQ=="
 }

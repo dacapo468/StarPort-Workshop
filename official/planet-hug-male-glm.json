@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/glm_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-glm-0.4.0.zip",
-  "bytes": 2149864,
-  "sha256": "04c14d6315632d24ad9f8aacc3a4db04a8be5b234745bdf03886734aee750698",
-  "manifestSha256": "1462b999f1df294e7af48d72da91af78742120f19f20d3f8855754f9d77789ee",
-  "signature": "HQNXlQx81TusyRrKWpeu13yxKQjjnrW7NPln1Rdv8tGm+b7lziKcY7iNK1CqIh41AKjHNvXfhzELlzfPHfXwBQ=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-male-glm-0.5.0.zip",
+  "bytes": 2152242,
+  "sha256": "2239a10a02a30fc0b9fc54d41473be8abd99a2d2303d3fbffce78f9d70305f6a",
+  "manifestSha256": "5d2eb7db2c274760e6758a1a0d682339c6f105b1fe8c0a095e74ae087e0efeef",
+  "signature": "cpk3xaNV1wtaPa/oxLXYUNbXLy0d+cfaT78IUtsQvjce8NhfllTF8+1clufjhDu7OOAc/yW5fZL++WXLw+krBA=="
 }

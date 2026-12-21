@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "上善无形 / ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/deepseek.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-deepseek-0.5.0.zip",
   "preview": {
     "bytes": 18862,
     "sha256": "a44bc76a5d0fef12527cfa9662bde261ea64e3799dc5abfe07b8e77ca273c10f",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-deepseek-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-deepseek-0.5.0.webp"
   },
-  "bytes": 1189632,
-  "sha256": "13697739d2f8311126d74d7d47119be8017fa0c0edcc08db89cecefe336b2442",
-  "manifestSha256": "9aa07cf1de6ec9af206496b32f1f8d0b7454f041831b6b43d30987361cf47706",
-  "signature": "L+DEY8JPUD0g/03l8vUfHJu/lrynv2+H28A1x3Ria/SLT4Zs1lbxzII0elAM4WQ2XfBtJIZGHd7VnVs8Naj+BA=="
+  "bytes": 1191685,
+  "sha256": "d0613670197a64c7beb995be90c569d4217c9d1cbbb87b39afdc3220b5175e8b",
+  "manifestSha256": "47dc1dcd431f23f22da5daf426ab1b7bc9b1d0bedf188eb0f7ed0eb95e5b317f",
+  "signature": "YZNOwCYi6jdxOSACd9fSnxfnsghMD3HGU8fznxx1/4sucRUaZ+ud7VQuiFDj0BDLzcVhu2h2/0/Cc73Ud3eWDQ=="
 }

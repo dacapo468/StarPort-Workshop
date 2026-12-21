@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/chatgpt.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-chatgpt-0.5.0.zip",
   "preview": {
     "bytes": 22318,
     "sha256": "5c020d313573738e3dd29ad4556cdc8b1f8903c6bbf7f4ec9877dbd4b2af2c6d",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-chatgpt-0.5.0.webp"
   },
-  "bytes": 1698186,
-  "sha256": "a55abb8fc4b596433329dbf7baefc4b6ebc7eb1c0c66ea182e0d2704048a42ad",
-  "manifestSha256": "8717afd6a409c2123d19446d68ab18e850ec5d5532d3b0cf94a340cbe2caf274",
-  "signature": "sv9rY4De9u05HM2MBrRpz5fkWUYnQf1XeoBThhnkvO9e5mPUnB7ds9PpVgzieJ/lYeWX3k9i94R0g+/OlL7UBw=="
+  "bytes": 1700239,
+  "sha256": "2e7c13b627e2d3ade2bcc2c1cfc6d79cd941ba7f11f8b02945fc93ed52a506ce",
+  "manifestSha256": "5fb0834721920a6987b12006da84512f12f7dcdaa7740990aca6fa1a6f34d08f",
+  "signature": "2ytSDCFT3tWlqrKZcAamja7OETXl4jPzmmu0ME24xh1ndHRwvwwauahipxTj81y0mHI3a5uyuhnBJ+Z5Lro+Cw=="
 }

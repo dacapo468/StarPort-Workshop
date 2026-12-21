@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/glm.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-glm-0.5.0.zip",
   "preview": {
     "bytes": 18188,
     "sha256": "db10a44bd22e8b40b04c9d0d1898340fd7f37041319366e8af2ac75a2ed743e0",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-glm-0.5.0.webp"
   },
-  "bytes": 1435343,
-  "sha256": "c9ba12a06e62e57575912078c0ba9d44bee952bd18dd6a0facb838ee40aa64ad",
-  "manifestSha256": "58913762a40cf30168393aa936a25f9194b19ef349f7a0275da900167ac0b052",
-  "signature": "Lr7eIRSOSRdD7PchOdUxokpOlK0OpjXNjJ4k2zhIRqPyFO3suCt86hjZMcpcM/0awpkw0VRWMMl4rjtvof6CCg=="
+  "bytes": 1437397,
+  "sha256": "f86194864a2f497f0b4e091f22e53327e7711aafc7882e2ffa73c2a3e8487a7a",
+  "manifestSha256": "fcdbb2124b77ae84f773d660748a0494f71b719bd70c6a9b57a4246816afa794",
+  "signature": "N8D1siN0uauxNhS01G/Ii++Q3tBwieAbCDghJPCYIcJs3k7TaZiIAeN5DawuAC6zTDwp0zpMjaQkJpSFBLXdBw=="
 }

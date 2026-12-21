@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/gemini_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-male-gemini-0.4.0.zip",
-  "bytes": 2009270,
-  "sha256": "7d748f45bf45af90cfb75026664ea80fcc88b67c45f0d8f83c46658d93d67ed3",
-  "manifestSha256": "081332b6f84a08c78de5aa6ea6e1211358fd09bc3bf42b014fe41955c1e3ba72",
-  "signature": "HbdPeNc6IvkW8ewPm7RtIpImkNNbDZ5A8XeUwKbNHOY0OrvOmFdG7GxZBt20bRpIUAdGdeN+PlQlc18hmvtIBg=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-male-gemini-0.5.0.zip",
+  "bytes": 2011649,
+  "sha256": "d3df6deef4d642eea19e34f27e25313c87d4d0605d0d608ced4ece3d059be424",
+  "manifestSha256": "cbcf5b97815173a5c30dc504058893bd5dd639bd24af63647705b823c95bc287",
+  "signature": "9kFNdXul42TZR79oE0Ny1nGHcl5pQ2GklcbhGbW/mnYiqxz2TWhi6DgV/tp/E+MYb4VWk/IXTa3PyBm013JuCw=="
 }

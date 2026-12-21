@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -14,9 +14,9 @@
   "entry": "src/plugins/latex.mjs",
   "type": "plugin",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.4.0/latex-0.4.0.zip",
-  "bytes": 780066,
-  "sha256": "17c039d30a2b6e78bcc03ff2b02e4c1ec2110d549fc952dbfd887b4a5ced2823",
-  "manifestSha256": "520c81d8360b5f08ed9aafc596cddb62e76322aa71116234a2da76ee81c0eadc",
-  "signature": "boL++m+tBS3rk3NbEIkmM2KO9U5vp3GkNpu8rpliGJiseT46Elh63RFdP6hsUlVC33SkSk4k0gYYWNd8Bvk6BQ=="
+  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.5.0/latex-0.5.0.zip",
+  "bytes": 783405,
+  "sha256": "16e4e21476136cfd6cce0f8e3d393168f89d705c7568900a7a1c67afb309a3f9",
+  "manifestSha256": "9b2cba91662e8f4147ed121ffe4b8c8651dcb7c1938dc1ee7db0b3590e326ca7",
+  "signature": "y/Di7DNMSI9fG6//sjzu8BGKu0wyApapHQ6b2WD79CMazodbMfHCQKdPo/psOHTtmp9oUOUhnAI+EUMSN57cDA=="
 }

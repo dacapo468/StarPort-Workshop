@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/claude-apprentice-chibi.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-claude-apprentice-chibi-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-claude-apprentice-chibi-0.5.0.zip",
   "preview": {
     "bytes": 20928,
     "sha256": "4e9a00c21fce20d1109df62700a95144c5839b5ac9e32c642084545ec6a265b4",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-claude-apprentice-chibi-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-claude-apprentice-chibi-0.5.0.webp"
   },
-  "bytes": 1778769,
-  "sha256": "ae88495b311c37a14e9fa8c0b6ae299d20b4ee83c8ba8f3647a9c928315b5a53",
-  "manifestSha256": "daa20f9e95bbbf1096d572f70ac14e4078e3e803671176ff8b87ccdd832684af",
-  "signature": "acuflDB5azJBUzoCRuuyRSW1Hi8a4dN8FOJ/otleL67HrMBNJauVz0N5Q8qhFZUYErnxrGT+hvWSs1D8vP8YBw=="
+  "bytes": 1780824,
+  "sha256": "574973a7e0d5a8eee7dd97b98c7772b9d0dbad5c395c66bcae2224a0cf5aef4c",
+  "manifestSha256": "1a74ff839d5b0cdcc7392cd1d00be5ab17a1ecb359bdf7990ecc77b81da6adaf",
+  "signature": "9KoGH/J2jgAUJ+3diLUNEazTrH8Q8utwohdNM/kk5B1YrrDk1Uysf3hzC1QJ/stSZKGcRc5PPAGLUAkQBkE7AQ=="
 }

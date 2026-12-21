@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/chatgpt-apprentice-chibi.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-apprentice-chibi-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-chatgpt-apprentice-chibi-0.5.0.zip",
   "preview": {
     "bytes": 20276,
     "sha256": "445d13bb0311f967a4bf94a06d3eb996250823d2bdc875be18011c509c4edf4a",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-chatgpt-apprentice-chibi-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-chatgpt-apprentice-chibi-0.5.0.webp"
   },
-  "bytes": 1683225,
-  "sha256": "53d52080040b6d1debab8b179b4a5739ddba06ed38bab4b531d6fc19ae25cc68",
-  "manifestSha256": "269017488b1472c02667839ad38a26492fcfc71447adb58f9472bf875f231cb9",
-  "signature": "MoPd/j4hTLXOdgF2panj06KDU8pQO8f3FWPqDRZ8jEVt971xZGRpCG5ppiESMyRvulngzUdpZn22uaQ6nq0ZCA=="
+  "bytes": 1685278,
+  "sha256": "022a9b59aa648ac15b78601c323394e2b9d1389faee374d78ddd6a290ed99e16",
+  "manifestSha256": "0962250c67f81e24f9f29958d1563d133ac70989ff239e255f9e89761e6cf6f5",
+  "signature": "qeUpxgh5wpdZkNvIlFSukNO2Mqmr9y80Kk2enGMMR4aDgr/FaqUFwhz2Cod48lCQylMFyCyWHvzKPI2wpfyFCQ=="
 }

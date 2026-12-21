@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ApprenTice",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/grok-apprentice-chibi.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-grok-apprentice-chibi-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-grok-apprentice-chibi-0.5.0.zip",
   "preview": {
     "bytes": 19788,
     "sha256": "352a98dbd4af26d73245a2531afa7228c2a18ad7cbacc1fce49c0b751538ffbb",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-grok-apprentice-chibi-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-grok-apprentice-chibi-0.5.0.webp"
   },
-  "bytes": 1600687,
-  "sha256": "15a75196456863a77ad0f67c741840ad41def98985865fe856ea69fa0f975928",
-  "manifestSha256": "362b262cba94da18271aeb38c587f29fd2d83d978b5b544e58191e7dce4384a4",
-  "signature": "d+clOW8ZfizhEGde5Bu0rIMeabhQ9IqtfUrIkjRRN7t9yNDZCqNwM9qA3DCb2GXC8BkHDiiwGEkNu/A3TWWfDA=="
+  "bytes": 1602738,
+  "sha256": "d395774b1858cd345b26fda18d177015572ef04c200c381a7b512176cc8f0b67",
+  "manifestSha256": "e8bb9b5d01004a57fd74b6042345f787ff8d571699b39750696a964e882f0c8a",
+  "signature": "29zJVqVsrBxvQlo5S0jaXbx9R7ez3QeHMcSEn2MMPEaiHIwfYMN00zDs7b+APOUR3uPPU8EGNdBKNgVpv+vdDQ=="
 }

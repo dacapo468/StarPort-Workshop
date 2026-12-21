@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/protagonist_female_grok_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-grok-0.4.0.zip",
-  "bytes": 3036374,
-  "sha256": "a234076dfdc06af390269f9c71f621d4db4dec4e178572a56f069ef645116aee",
-  "manifestSha256": "8b57b119397d3934c13df67e2860119d5a29eb48e62884f2a8d38d4d4f5fccb3",
-  "signature": "xVvdHXuz0/6Fv1hrwlVk/oL1Pkwnu2fvPbsb4lPcHB9ojHrbE19vvT+3Dzoiea1OhQToH3sFDuS7LA+kIAgaCw=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-female-grok-0.5.0.zip",
+  "bytes": 3038753,
+  "sha256": "a31f2266a4477a75d11e93b17a4f5e9981630db3cc6cb818d22f9fdc033b4256",
+  "manifestSha256": "500d5af9c5a9a1b5ade02c23727e7bd69ca84d8bbd423e0ab7e1cb125632f60c",
+  "signature": "9LTY/T/jzueD6lWhQQ5dG5a9NAH9Voa4Mrewk6tgLok3QFWycpFxOkWBpLE3cYeEKvalxThz42CM/x1bOwM8Cw=="
 }

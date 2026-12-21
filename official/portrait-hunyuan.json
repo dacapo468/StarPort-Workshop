@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/hunyuan.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-hunyuan-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-hunyuan-0.5.0.zip",
   "preview": {
     "bytes": 15678,
     "sha256": "f10bf6bff7eecc885599cfc39bd2e0fd4fd03808f57b43b5b675670d011c4955",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-hunyuan-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-hunyuan-0.5.0.webp"
   },
-  "bytes": 979768,
-  "sha256": "09c3643d68f3f14231e629e64ae7ec809befe988cb8503975c94fc483cc84d87",
-  "manifestSha256": "9daad16a475b0716101c0a09419c116756e352376c6c71cc3fe42c6a65c418a1",
-  "signature": "XVU2nuLxaBExdT4gYGEcpma60AWmYCXPu5tMET6gVul0bW8rroJB1Uto7O8Fqh0UPwlUR2W9e6fVHAJATP5VAg=="
+  "bytes": 981822,
+  "sha256": "931a20b7b30b4898cf865c2daa21c8c82464c8ef03ecc08ca496fe150f6fece6",
+  "manifestSha256": "64b7cf3a11084afd8895225294166d8e1e2a73336eba6de3009127a822ba1de2",
+  "signature": "nP9SSAOr4Ljo2u4ObMcDMwVVY7iTQKHW7a6mOAx0DGbdpthr29tvLid2fSFoRTd4amdn0u0Ic7mKEhY52s0vDg=="
 }

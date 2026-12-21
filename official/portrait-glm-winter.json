@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "ZipZipPipe",
@@ -19,14 +19,14 @@
   },
   "entry": "public/world/companion-portraits/gallery/glm-winter.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-winter-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-glm-winter-0.5.0.zip",
   "preview": {
     "bytes": 17590,
     "sha256": "1f1d380d0e89d403abe17ff08bbf36c543619efa171a6d0e2fe1e85221289cc4",
-    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/portrait-glm-winter-0.4.0.webp"
+    "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/portrait-glm-winter-0.5.0.webp"
   },
-  "bytes": 2841286,
-  "sha256": "8fba50b73dba93163984df3c4dbc86326f1005ae773672dd8b40ff69fb4c8f0c",
-  "manifestSha256": "6284357dec7ccc3974558ac04bc21829f2d61f35537baf65971c204509204c3d",
-  "signature": "r31Y8PF5t3fPdVLcNTzZc47uDIzQUYjYHPJ2ty8kd08rDR5MVUmeAKSn71rmDDyoMJkoYWNiDTsNsp/t7+XxAg=="
+  "bytes": 2843341,
+  "sha256": "938f2c55d0ff52f5224850716af86e570b4e22f7e5641b83ead276d8cbdb4b1d",
+  "manifestSha256": "712c8369b1529ce1236cd8e8c848d256c0a6954e36291d78dd1bad00ddd28eff",
+  "signature": "xjeTAc/gOQCNVzSXTJoAwVZHKGuHLLqScQMk1GVcQ9BjIXozJFj0q6/gPDtr1zNiaQcKKniPvPYtPIu0AyytBA=="
 }

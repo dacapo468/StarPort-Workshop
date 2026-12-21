@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/protagonist_female_minimax_tietie_c1.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-hug-female-minimax-0.4.0.zip",
-  "bytes": 2749758,
-  "sha256": "173510eee209a648c83e8b250e36285f1480bcd3c4e679d505b399c803d4bb35",
-  "manifestSha256": "46ca65ed41035c69e09c67f31fea4b42679b24d406896599f63fb81978e868fe",
-  "signature": "Dp4aYVArY+fZs+/WYLsz1zQzVxPykof6+al4HDa+D90x1i3vKvzqeAFTJSdaB7N+jbO1qTQV2qaHibQjhR9lAA=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-hug-female-minimax-0.5.0.zip",
+  "bytes": 2752135,
+  "sha256": "aa85142df3f1b5dc2d36e736e999384a2eb3c511263a866cf53db477cd58f1bd",
+  "manifestSha256": "3c248aa0f6611089161aa8a86e89c501a80d390097c37888d3fb183549702d9d",
+  "signature": "8qI0lQd6gvqk6gfGcDeF8QnrxmNk6CtGBPo1JojZfP7j8ClTVWuMh3mnNtA7adr1zcrLJv7l+v41Pnkr7GUfBg=="
 }

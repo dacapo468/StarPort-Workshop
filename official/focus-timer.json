@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -14,9 +14,9 @@
   "entry": "src/plugins/focus-timer.mjs",
   "type": "plugin",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.4.0/focus-timer-0.4.0.zip",
+  "url": "https://github.com/dacapo468/StarPort-Workshop/releases/download/v0.5.0/focus-timer-0.5.0.zip",
   "bytes": 19474,
-  "sha256": "5242bfe89e435e28cae28c4503f78d8c4bb570ee921883ab97237a886b121d39",
-  "manifestSha256": "0045e7f55ca338fda43d04fa87b616eb88b772b80db7b78ff06030a801ebfb04",
-  "signature": "ffu2lhjtdUOZmM/7wbEHPnNf9gj7eduBDX0Uaxx3Fi/bKpgH/iQFbLKHFHZP2nI//0GU6jcSQf5S6UQ+hhnRCA=="
+  "sha256": "49d539d436cca88e0767d95b67683ef88db1b3df7d0ddca3c4cf098ce265f0c3",
+  "manifestSha256": "2cbb88fd50bdeec60e3119844e64d9ae5a034e04c58a2c5d44cfc9f4dddd7a78",
+  "signature": "5H/1eFGlYgmnOjsIu8bryBDjCCX7Yj3RIv7DF65rNq5/AVcaDjSUY6vKd4SYBDq6pgkrlZ0+mTerdu75piCXBw=="
 }

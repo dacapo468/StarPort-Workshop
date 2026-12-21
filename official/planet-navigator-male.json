@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "engine": ">=0.4.0 <0.5.0",
+  "version": "0.5.0",
+  "engine": ">=0.5.0 <0.6.0",
   "capabilities": [],
   "dependencies": {},
   "author": "StarPort",
@@ -17,9 +17,9 @@
   },
   "entry": "public/world/assets/protagonist_idle.png",
   "source": "official",
-  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.4.0/planet-navigator-male-0.4.0.zip",
-  "bytes": 1915145,
-  "sha256": "ab610a9a6d9166cfb0c5befa43661f73f3c9ac07d1d82021bdff0cc21748eb60",
-  "manifestSha256": "3abf29e761a43de7b64e5391fd83868ea106dca3d751fd57602c6cffe65fe052",
-  "signature": "KLfZgLGtumTEGFHp57dvVM2egxP1u7aUVv3XqI/yKz8GqduXB7mIc2V3NHAQ3LhV9FiX92yq0Gh9KDGYW2jzDA=="
+  "url": "https://github.com/dacapo468/StarPort-Art/releases/download/v0.5.0/planet-navigator-male-0.5.0.zip",
+  "bytes": 1917526,
+  "sha256": "970474f48f1ad4645682366e0386e987623e0d2c620ddfbda9a9dd90aeffd1a5",
+  "manifestSha256": "e2864571d160ea52379c96b58224b44b31fe61ddfade35e955ea0dceacf32d8f",
+  "signature": "94loCzvZ1b0/dVD0emgahPejnyleYnfkxv4RHnEaT9b0oevX5Etg2KE2uMPfBNiOK6NloK+TTQ7UPZjYFp/HBQ=="
 }
